@@ -141,6 +141,21 @@
       "notes": "صفحة تعريفية حية: اسم المتجر + وصف حقيقي + زر «زيارة متجر قطرة عسل» بيربط على qatretasal.com. اللينك بيمر عبر redirect جوجل (google.com/url?q=) فقيمته في السيو محدودة، لكن الصفحة حقيقية ومنشورة للعامة.",
       "evidence": "",
       "ts": "2026-12-17T12:19:07"
+    },
+    {
+      "id": "2026-12-17-linktr.ee",
+      "date": "2026-12-17",
+      "platform": "Linktree",
+      "domain": "linktr.ee",
+      "type": "profile",
+      "status": "published",
+      "profile_url": "https://linktr.ee/qatretasalstore",
+      "anchor": "قطرة عسل | عسل طبيعي فاخر ومشتقاته في السعودية",
+      "target": "https://qatretasal.com/",
+      "link_type": "direct",
+      "notes": "صفحة بروفايل حية: اسم المتجر + وصف + لينك مباشر على qatretasal.com (اتأكدت من الـhref في الصفحة المنشورة). الرابط مش noreferrer-only: rel=noopener noreferrer بدون nofollow. الحساب اتعمل بحساب جوجل الخاص بالمتجر.",
+      "evidence": "",
+      "ts": "2026-12-17T13:04:00"
     }
   ]
 }
