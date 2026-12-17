@@ -133,14 +133,14 @@
       "platform": "Google Sites",
       "domain": "sites.google.com",
       "type": "web2.0",
-      "status": "pending",
-      "profile_url": "",
-      "anchor": "",
+      "status": "published",
+      "profile_url": "https://sites.google.com/view/qatretasal",
+      "anchor": "زيارة متجر قطرة عسل",
       "target": "https://qatretasal.com/",
       "link_type": "unknown",
-      "notes": "الجلسة شغالة والدخول تمام، لكن محرر الموقع لم يفتح (بقيت على صفحة اختيار القالب) — محتاج جولة تانية.",
+      "notes": "صفحة تعريفية حية: اسم المتجر + وصف حقيقي + زر «زيارة متجر قطرة عسل» بيربط على qatretasal.com. اللينك بيمر عبر redirect جوجل (google.com/url?q=) فقيمته في السيو محدودة، لكن الصفحة حقيقية ومنشورة للعامة.",
       "evidence": "",
-      "ts": "2026-12-17T11:56:24"
+      "ts": "2026-12-17T12:19:07"
     }
   ]
 }
