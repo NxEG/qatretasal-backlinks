@@ -156,6 +156,21 @@
       "notes": "صفحة بروفايل حية: اسم المتجر + وصف + لينك مباشر على qatretasal.com (اتأكدت من الـhref في الصفحة المنشورة). الرابط مش noreferrer-only: rel=noopener noreferrer بدون nofollow. الحساب اتعمل بحساب جوجل الخاص بالمتجر.",
       "evidence": "",
       "ts": "2026-12-17T13:04:00"
+    },
+    {
+      "id": "2026-12-17-medium.com",
+      "date": "2026-12-17",
+      "platform": "Medium",
+      "domain": "medium.com",
+      "type": "article",
+      "status": "published",
+      "profile_url": "https://medium.com/p/8c00d70641e0",
+      "anchor": "قطرة عسل",
+      "target": "https://qatretasal.com/",
+      "link_type": "redirect",
+      "notes": "مقال أصلي بالعربي (أنواع العسل في السعودية، ~٥٥٨ كلمة) منشور على بروفايل المتجر، وفيه لينكين: واحد بنص «قطرة عسل» وواحد بالرابط في آخر المقال. مهم: ميديم بيمرّر اللينكين عبر medium.com/r/?url= فالقيمة السيو محدودة، لكن المقال حقيقي ومنشور للعامة على بروفايل باسم المتجر.",
+      "evidence": "",
+      "ts": "2026-12-17T15:54:00"
     }
   ]
 }
