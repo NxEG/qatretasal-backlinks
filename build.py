@@ -12,8 +12,8 @@ STATUS_AR = {"published":"منشور","pending":"قيد المراجعة","faile
 TYPE_AR = {"directory":"دليل أعمال","web2.0":"Web 2.0 / بروفايل","bookmark":"بوك مارك",
            "social":"شبكة اجتماعية","guestpost":"مقال / جيست بوست","blog":"مدونة"}
 LINK_AR = {"dofollow":"Dofollow","nofollow":"Nofollow","unknown":"غير محدد"}
-MODEL_AR = {"paid":"بيبيع إعلانات/رعاية مدفوعة","editorial":"بيقبل نشر تحريري","both":"الاتنين","unknown":"مش متأكد — يحتاج تواصل"}
-MODEL_CLS = {"paid":"s-failed","editorial":"s-published","both":"s-pending","unknown":"s-skipped"}
+MODEL_AR = {"editorial":"فرصة تحريرية حقيقية","paid":"رعاية/إعلان مدفوع","avoid":"نتخطاه"}
+MODEL_CLS = {"paid":"s-pending","editorial":"s-published","avoid":"s-failed"}
 
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
@@ -78,7 +78,8 @@ def main():
     date_opts = "".join('<option value="%s">%s</option>' % (k,k) for k in day_keys)
 
     def trow(t, i):
-        model = t.get("model","unknown")
+        model = t.get("cat") or t.get("model","editorial")
+        conf = "" if t.get("confirmed") else ' <span class="unc">غير مؤكد</span>' 
         ev = t.get("evidence_url") or ""
         ev_html = ('<a href="%s" target="_blank" rel="noopener nofollow">الدليل</a>' % esc(ev)) if ev else "—"
         src = ""
@@ -107,12 +108,13 @@ def main():
                 fmt(t.get("visits")), esc("زيارة/شهر" + ((" · " + t.get("visits_period")) if t.get("visits_period") else "") if t.get("visits") is not None else "زيارات: غير متاحة"),
                 fmt(t.get("refdomains")), fmt(t.get("backlinks")),
                 esc(t.get("relevance","")), esc(t.get("benefit","")), esc(t.get("why","")),
-                MODEL_CLS.get(model,"s-skipped"), esc(MODEL_AR.get(model, model)), ev_html + src)
+                MODEL_CLS.get(model,"s-skipped"), esc(MODEL_AR.get(model, model)) + conf, ev_html + src)
 
     top_rows = "\n".join(trow(t,i+1) for i,t in enumerate(tops_sorted)) or '<tr class="empty"><td colspan="11">لسه مفيش مواقع مضافة.</td></tr>'
     last_add = max((t.get("added_date","") for t in tops), default="—")
-    n_paid = sum(1 for t in tops if t.get("model") in ("paid","both"))
-    n_edit = sum(1 for t in tops if t.get("model") in ("editorial","both"))
+    n_paid = sum(1 for t in tops if t.get("cat") == "paid")
+    n_edit = sum(1 for t in tops if t.get("cat") == "editorial")
+    n_avoid = sum(1 for t in tops if t.get("cat") == "avoid")
     add_dates = sorted({t.get("added_date","") for t in tops if t.get("added_date")}, reverse=True)
     add_opts = "".join('<option value="%s">%s</option>' % (k,k) for k in add_dates)
     updated = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
@@ -136,6 +138,9 @@ header.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-conte
 border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
 .brand h1{margin:0;font-size:23px}.brand p{margin:4px 0 0;color:var(--mut);font-size:13px}
 .pill{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12.5px;color:var(--mut)}
+.policy{background:rgba(232,176,75,.08);border:1px solid rgba(232,176,75,.35);border-radius:12px;
+padding:11px 14px;font-size:13px;color:#f0dcb4;margin-bottom:16px;line-height:1.7}
+.unc{font-size:10.5px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-inline-start:4px}
 .tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
 .tab{background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:12px 12px 0 0;
 padding:11px 20px;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:700}
@@ -198,6 +203,10 @@ td.notes,td.why{max-width:none}}
   <div class="pill">آخر تحديث: %(updated)s</div>
 </header>
 
+<div class="policy">
+  جوجل بتعتبر بناء اللينكات الآلي والأدلة منخفضة الجودة ومزارع اللينكات مخالفة لسياساتها. اللي بنعمله هنا لينكات مجانية حقيقية على منصات فيها بروفايل ومحتوى فعلي — مش شراء ترتيب، ومفيش لينكات مدفوعة جوّه التنفيذ.
+</div>
+
 <div class="tabs">
   <button class="tab on" data-p="p-log">سجل الباكلينك اليومي</button>
   <button class="tab" data-p="p-top">أفضل المواقع (تراكمي)</button>
@@ -248,17 +257,17 @@ td.notes,td.why{max-width:none}}
 <div class="kpis">
   <div class="kpi"><div class="v">%(n_top)d</div><div class="l">موقع في القائمة التراكمية</div></div>
   <div class="kpi"><div class="v">%(last_add)s</div><div class="l">آخر إضافة</div></div>
-  <div class="kpi"><div class="v" style="color:var(--bad)">%(n_paid)d</div><div class="l">بيبيع إعلانات/رعاية</div></div>
-  <div class="kpi"><div class="v" style="color:var(--ok)">%(n_edit)d</div><div class="l">بيقبل نشر تحريري</div></div>
+  <div class="kpi"><div class="v" style="color:var(--ok)">%(n_edit)d</div><div class="l">فرصة تحريرية</div></div>
+  <div class="kpi"><div class="v" style="color:var(--warn)">%(n_paid)d</div><div class="l">رعاية/إعلان مدفوع</div></div>
+  <div class="kpi"><div class="v" style="color:var(--bad)">%(n_avoid)d</div><div class="l">نتخطاه</div></div>
 </div>
 <div class="controls">
   <input type="search" id="q2" placeholder="بحث في المواقع الموصى بها…">
   <div class="chips" id="chips2">
     <button class="chip on" data-m="all">الكل</button>
-    <button class="chip" data-m="paid">بيبيع إعلانات</button>
-    <button class="chip" data-m="editorial">تحريري</button>
-    <button class="chip" data-m="both">الاتنين</button>
-    <button class="chip" data-m="unknown">مش متأكد</button>
+    <button class="chip" data-m="editorial">فرصة تحريرية</button>
+    <button class="chip" data-m="paid">رعاية/إعلان مدفوع</button>
+    <button class="chip" data-m="avoid">نتخطاه</button>
   </div>
   <select id="fadd"><option value="">كل تواريخ الإضافة</option>%(add_opts)s</select>
   <select id="fsort"><option value="new">الأحدث إضافة</option><option value="rank">الأقوى ترتيبًا (Tranco)</option>
@@ -268,7 +277,7 @@ td.notes,td.why{max-width:none}}
 <table id="tbl2">
   <thead><tr><th>#</th><th>الموقع</th><th>تاريخ الإضافة</th><th>ترتيب Tranco</th><th>زيارات/شهر</th>
   <th>دومينات مرجّعة</th><th>باكلينك</th><th>ارتباطه بمجالنا</th><th>الفايدة المتوقعة</th>
-  <th>سبب الاختيار</th><th>نموذج النشر</th></tr></thead>
+  <th>سبب الاختيار</th><th>التصنيف</th></tr></thead>
   <tbody>
 %(top_rows)s
   </tbody>
@@ -277,7 +286,7 @@ td.notes,td.why{max-width:none}}
   <b>منهجية التبويب:</b> القائمة تراكمية — كل يوم تتضاف مواقع جديدة، والقديم ما يتمسحش. الأرقام كلها من مصادر عامة مفتوحة:
   ترتيب Tranco (tranco-list.eu، بيتحدث يوميًا)، الزيارات والدومينات المرجّعة من صفحة Semrush العامة للدومين، وعمر الدومين من RDAP.
   أي رقم مش متاح من مصدر موثّق مكتوب «غير متاح» بدل تقدير من غير دليل.
-  <b>عمود نموذج النشر</b> بيقول الموقع بيبيع لينكات مدفوعة ولا بيقبل نشر تحريري حقيقي ولا الاتنين — والدليل مربوط في نفس الخلية.
+  <b>عمود التصنيف</b> بيقول الموقع بيبيع لينكات مدفوعة ولا بيقبل نشر تحريري حقيقي ولا الاتنين — والدليل مربوط في نفس الخلية.
   بيع الإعلانات مش معناه بيع لينكات dofollow: الإعلان المدفوع في الغالب بيطلع بلينك nofollow أو بدون لينك. عمود «نموذج النشر» بيوصف اللي الموقع بيعرضه فعلاً على صفحته، والدليل مربوط في نفس الخلية. شراء لينكات تمرّر سلطة الدومين مخالف لسياسات جوجل وممكن يضر الموقع — القرار قرارك، والعمود ده موجود عشان تشوف الصورة كاملة.
 </footer>
 </section>
@@ -345,7 +354,7 @@ td.notes,td.why{max-width:none}}
     "updated": esc(updated), "total": total, "pub": pub, "fail": fail, "skip": skip, "domains": domains,
     "dof": dof, "rate": rate, "day_cards": day_cards, "type_opts": type_opts, "date_opts": date_opts,
     "rows": rows, "top_rows": top_rows, "n_top": len(tops), "last_add": esc(last_add),
-    "n_paid": n_paid, "n_edit": n_edit, "add_opts": add_opts,
+    "n_paid": n_paid, "n_edit": n_edit, "n_avoid": n_avoid, "add_opts": add_opts,
 }
     open(OUT, "w", encoding="utf-8").write(page)
     print("OK", OUT, "| entries:", total, "published:", pub, "failed:", fail, "skipped:", skip,
