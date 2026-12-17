@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سجل الباكلينك اليومي — قطرة عسل</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#0f0b07;--panel:#191209;--panel2:#221809;--line:#3a2a14;--gold:#e8b04b;--gold2:#f6d488;
+--txt:#f3e9d8;--mut:#b6a186;--ok:#4ec97a;--bad:#ef6a6a;--warn:#e8b04b;--info:#6aa9ef}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#2a1c0c 0%,var(--bg) 60%);color:var(--txt);
+font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+a{color:var(--gold2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1320px;margin:0 auto;padding:26px 18px 70px}
+header.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+.brand h1{margin:0;font-size:23px}.brand p{margin:4px 0 0;color:var(--mut);font-size:13px}
+.pill{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12.5px;color:var(--mut)}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:12px 12px 0 0;
+padding:11px 20px;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:700}
+.tab.on{background:linear-gradient(180deg,#2b1e0c,#1d1409);color:var(--gold2);border-color:var(--gold)}
+.panel{display:none}.panel.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:6px 0 20px}
+.kpi{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .v{font-size:25px;font-weight:700;color:var(--gold2)}.kpi .l{font-size:12.5px;color:var(--mut)}
+.days{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.daycard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px}
+.daycard .dd{color:var(--gold);font-weight:700;font-size:13.5px}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--panel);
+border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:16px}
+.controls input[type=search]{flex:1 1 240px;min-width:200px;background:#0d0904;border:1px solid var(--line);
+color:var(--txt);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:14px}
+.controls select{background:#0d0904;border:1px solid var(--line);color:var(--txt);border-radius:10px;
+padding:10px;font-family:inherit;font-size:13.5px}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#0d0904;color:var(--mut);border-radius:999px;padding:7px 13px;
+font-size:13px;cursor:pointer;font-family:inherit}
+.chip.on{background:var(--gold);color:#22160a;border-color:var(--gold);font-weight:700}
+.count{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+overflow:hidden;font-size:13px}
+thead th{background:#1e1509;color:var(--gold);text-align:right;padding:11px 10px;font-weight:700;font-size:12.5px;
+border-bottom:1px solid var(--line);white-space:nowrap}
+tbody td{padding:10px;border-bottom:1px solid #241a0e;vertical-align:top}
+tbody tr:hover{background:#1d1408}
+td.num{color:var(--mut);width:38px}td.dt{color:var(--mut);white-space:nowrap;font-size:12.5px}
+td.num2{font-weight:700;color:var(--gold2);white-space:nowrap}
+td.num2 .sub{display:block;font-weight:400;color:var(--mut);font-size:11px}
+.pname{display:block;font-weight:700}.ptype{display:block;color:var(--mut);font-size:11.5px}
+.badge{display:inline-block;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.s-published{background:rgba(78,201,122,.15);color:var(--ok);border:1px solid rgba(78,201,122,.35)}
+.s-failed{background:rgba(239,106,106,.13);color:var(--bad);border:1px solid rgba(239,106,106,.35)}
+.s-skipped{background:rgba(232,176,75,.13);color:var(--warn);border:1px solid rgba(232,176,75,.35)}
+.s-pending{background:rgba(106,169,239,.13);color:var(--info);border:1px solid rgba(106,169,239,.35)}
+.lt{color:var(--mut);font-size:12.5px;white-space:nowrap}
+.notes{color:#cdbca2;font-size:12.5px;max-width:300px}
+.why{max-width:340px}
+.shot{font-size:11.5px;border:1px solid var(--line);border-radius:6px;padding:1px 6px;margin-inline-start:4px}
+.src,.src2{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:1px 6px;margin:2px 2px 0 0;display:inline-block;color:var(--mut)}
+.srcline{margin-top:4px}
+.empty td{text-align:center;color:var(--mut);padding:30px}
+footer{margin-top:26px;color:var(--mut);font-size:12.5px;border-top:1px solid var(--line);padding-top:14px}
+footer b{color:var(--gold)}
+@media(max-width:820px){table,thead,tbody,tr,td,th{display:block}thead{display:none}
+tbody tr{border-bottom:1px solid var(--line);padding:10px}tbody td{border:0;padding:3px 0}
+td.notes,td.why{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand">
+    <h1>سجل بناء الباكلينك — قطرة عسل</h1>
+    <p><a href="https://qatretasal.com/" target="_blank" rel="noopener">https://qatretasal.com/</a> · متجر إلكتروني للعسل الطبيعي ومشتقاته</p>
+  </div>
+  <div class="pill">آخر تحديث: 2026-12-17 11:09</div>
+</header>
+
+<div class="tabs">
+  <button class="tab on" data-p="p-log">سجل الباكلينك اليومي</button>
+  <button class="tab" data-p="p-top">أفضل المواقع (تراكمي)</button>
+</div>
+
+<section class="panel on" id="p-log">
+<div class="kpis">
+  <div class="kpi"><div class="v">7</div><div class="l">إجمالي المحاولات</div></div>
+  <div class="kpi"><div class="v" style="color:var(--ok)">0</div><div class="l">منشور فعليًا</div></div>
+  <div class="kpi"><div class="v" style="color:var(--bad)">3</div><div class="l">فشل (بسبب مسجّل)</div></div>
+  <div class="kpi"><div class="v" style="color:var(--warn)">2</div><div class="l">متخطى (بسبب مسجّل)</div></div>
+  <div class="kpi"><div class="v">7</div><div class="l">نطاق مختلف</div></div>
+  <div class="kpi"><div class="v">0</div><div class="l">Dofollow منشور</div></div>
+  <div class="kpi"><div class="v">0.0%</div><div class="l">نسبة النجاح</div></div>
+</div>
+<div class="days">
+<div class="daycard"><div class="dd">2026-12-17</div><div class="dstats"><b class="ok">0</b> منشور · <b class="bad">3</b> فشل · <b class="warn">2</b> متخطى</div></div>
+</div>
+<div class="controls">
+  <input type="search" id="q" placeholder="بحث: اسم الموقع، النطاق، نص الرابط، ملاحظة…">
+  <div class="chips" id="chips">
+    <button class="chip on" data-s="all">الكل</button>
+    <button class="chip" data-s="published">منشور</button>
+    <button class="chip" data-s="failed">فشل</button>
+    <button class="chip" data-s="skipped">متخطى</button>
+    <button class="chip" data-s="pending">قيد المراجعة</button>
+  </div>
+  <select id="ftype"><option value="">كل الأنواع</option><option value="directory">دليل أعمال</option><option value="web2.0">Web 2.0 / بروفايل</option><option value="bookmark">بوك مارك</option><option value="social">شبكة اجتماعية</option><option value="guestpost">مقال / جيست بوست</option><option value="blog">مدونة</option></select>
+  <select id="flink"><option value="">كل أنواع الروابط</option><option value="dofollow">Dofollow</option>
+    <option value="nofollow">Nofollow</option><option value="unknown">غير محدد</option></select>
+  <select id="fdate"><option value="">كل الأيام</option><option value="2026-12-17">2026-12-17</option></select>
+  <span class="count" id="cnt"></span>
+</div>
+<table id="tbl">
+  <thead><tr><th>#</th><th>الموقع / المنصة</th><th>الحالة</th><th>الرابط</th><th>نص الرابط</th>
+  <th>نوع الرابط</th><th>ملاحظات</th><th>التاريخ</th></tr></thead>
+  <tbody>
+<tr data-status="failed" data-type="web2.0" data-date="2026-12-17" data-link="unknown" data-text="disqus.com disqus  https://qatretasal.com/ فورم التسجيل رفض إنشاء الحساب مرتين (رسالة: we couldn&#x27;t create your account) — غالبًا captcha مخفي أو قاعدة باسورد. اتجرب مرتين وسُجّل فشل. web2.0 failed"><td class="num">1</td><td class="plat"><span class="pname">Disqus</span><span class="ptype">Web 2.0 / بروفايل</span></td><td><span class="badge s-failed">فشل</span></td><td class="lnk">— </td><td class="anchor"></td><td class="lt">غير محدد</td><td class="notes">فورم التسجيل رفض إنشاء الحساب مرتين (رسالة: We couldn&#x27;t create your account) — غالبًا captcha مخفي أو قاعدة باسورد. اتجرب مرتين وسُجّل فشل.</td><td class="dt">2026-12-17</td></tr>
+<tr data-status="pending" data-type="social" data-date="2026-12-17" data-link="unknown" data-text="plurk.com plurk https://qatretasal.com/ https://qatretasal.com/ حساب اتعمل واتأكد الإيميل، والبايو فيه وصف المتجر والرابط. بليرك بتحجب اللينكات الخارجية أول ٣ أيام من التسجيل (شرط المنصة) — يتراجع ٢٠ ديسمبر. social pending"><td class="num">2</td><td class="plat"><span class="pname">Plurk</span><span class="ptype">شبكة اجتماعية</span></td><td><span class="badge s-pending">قيد المراجعة</span></td><td class="lnk"><a href="https://www.plurk.com/qatretasal" target="_blank" rel="noopener nofollow">plurk.com</a> </td><td class="anchor">https://qatretasal.com/</td><td class="lt">غير محدد</td><td class="notes">حساب اتعمل واتأكد الإيميل، والبايو فيه وصف المتجر والرابط. بليرك بتحجب اللينكات الخارجية أول ٣ أيام من التسجيل (شرط المنصة) — يتراجع ٢٠ ديسمبر.</td><td class="dt">2026-12-17</td></tr>
+<tr data-status="pending" data-type="web2.0" data-date="2026-12-17" data-link="unknown" data-text="carrd.com carrd  https://qatretasal.com/ الحساب اتعمل واتأكد الإيميل. صفحة profile لسه محتاجة بناء ونشر — وقت المتصفح خلص قبل ما تخلص. web2.0 pending"><td class="num">3</td><td class="plat"><span class="pname">Carrd</span><span class="ptype">Web 2.0 / بروفايل</span></td><td><span class="badge s-pending">قيد المراجعة</span></td><td class="lnk"><a href="https://carrd.com/dashboard" target="_blank" rel="noopener nofollow">carrd.com</a> </td><td class="anchor"></td><td class="lt">غير محدد</td><td class="notes">الحساب اتعمل واتأكد الإيميل. صفحة Profile لسه محتاجة بناء ونشر — وقت المتصفح خلص قبل ما تخلص.</td><td class="dt">2026-12-17</td></tr>
+<tr data-status="failed" data-type="web2.0" data-date="2026-12-17" data-link="unknown" data-text="about.me about.me  https://qatretasal.com/ التسجيل بقى عبر فيسبوك/جوجل فقط (مفيش إيميل)، وصفحة التسجيل بتطلع خطأ recaptcha enterprise quota. محتاج جلسة جوجل. web2.0 failed"><td class="num">4</td><td class="plat"><span class="pname">about.me</span><span class="ptype">Web 2.0 / بروفايل</span></td><td><span class="badge s-failed">فشل</span></td><td class="lnk">— </td><td class="anchor"></td><td class="lt">غير محدد</td><td class="notes">التسجيل بقى عبر فيسبوك/جوجل فقط (مفيش إيميل)، وصفحة التسجيل بتطلع خطأ reCAPTCHA Enterprise quota. محتاج جلسة جوجل.</td><td class="dt">2026-12-17</td></tr>
+<tr data-status="skipped" data-type="blog" data-date="2026-12-17" data-link="unknown" data-text="wordpress.com wordpress.com  https://qatretasal.com/ الخزنة بترفض تعبئة كلمة السر على نطاق مشترك (wordpress.com) ومفيش طريقة آمنة تانية لإنشاء الحساب. blog skipped"><td class="num">5</td><td class="plat"><span class="pname">WordPress.com</span><span class="ptype">مدونة</span></td><td><span class="badge s-skipped">متخطى</span></td><td class="lnk">— </td><td class="anchor"></td><td class="lt">غير محدد</td><td class="notes">الخزنة بترفض تعبئة كلمة السر على نطاق مشترك (wordpress.com) ومفيش طريقة آمنة تانية لإنشاء الحساب.</td><td class="dt">2026-12-17</td></tr>
+<tr data-status="skipped" data-type="bookmark" data-date="2026-12-17" data-link="unknown" data-text="diigo.com diigo  https://qatretasal.com/ رابط التسجيل بيحوّل لصفحة الاشتراك المدفوع — مفيش تسجيل مجاني دلوقتي. bookmark skipped"><td class="num">6</td><td class="plat"><span class="pname">Diigo</span><span class="ptype">بوك مارك</span></td><td><span class="badge s-skipped">متخطى</span></td><td class="lnk">— </td><td class="anchor"></td><td class="lt">غير محدد</td><td class="notes">رابط التسجيل بيحوّل لصفحة الاشتراك المدفوع — مفيش تسجيل مجاني دلوقتي.</td><td class="dt">2026-12-17</td></tr>
+<tr data-status="failed" data-type="bookmark" data-date="2026-12-17" data-link="unknown" data-text="pearltrees.com pearltrees  https://qatretasal.com/ صفحة التسجيل بترجع إطار فاضي بدون أي فورم (المحتوى بيتحمل من مصدر خارجي مش متاح). bookmark failed"><td class="num">7</td><td class="plat"><span class="pname">Pearltrees</span><span class="ptype">بوك مارك</span></td><td><span class="badge s-failed">فشل</span></td><td class="lnk">— </td><td class="anchor"></td><td class="lt">غير محدد</td><td class="notes">صفحة التسجيل بترجع إطار فاضي بدون أي فورم (المحتوى بيتحمل من مصدر خارجي مش متاح).</td><td class="dt">2026-12-17</td></tr>
+  </tbody>
+</table>
+<footer>
+  <b>منهجية:</b> كل صف محاولة واحدة. «منشور» = الحساب/الإدراج اتعمل فعليًا والرابط ظهر على الصفحة.
+  الموقع اللي رفض أو طلب دفع أو احتاج تحقق مش ممكن يتسجل «فشل» أو «متخطى» وسببه مكتوب — ومش محسوب باكلينك.
+  النشر المدفوع مستبعد من التنفيذ بالكامل. مفيش مزارع روابط، ولا نصوص مكرّرة، ولا حشو كلمات مفتاحية.
+</footer>
+</section>
+
+<section class="panel" id="p-top">
+<div class="kpis">
+  <div class="kpi"><div class="v">10</div><div class="l">موقع في القائمة التراكمية</div></div>
+  <div class="kpi"><div class="v">2026-12-17</div><div class="l">آخر إضافة</div></div>
+  <div class="kpi"><div class="v" style="color:var(--bad)">5</div><div class="l">بيبيع إعلانات/رعاية</div></div>
+  <div class="kpi"><div class="v" style="color:var(--ok)">0</div><div class="l">بيقبل نشر تحريري</div></div>
+</div>
+<div class="controls">
+  <input type="search" id="q2" placeholder="بحث في المواقع الموصى بها…">
+  <div class="chips" id="chips2">
+    <button class="chip on" data-m="all">الكل</button>
+    <button class="chip" data-m="paid">بيبيع إعلانات</button>
+    <button class="chip" data-m="editorial">تحريري</button>
+    <button class="chip" data-m="both">الاتنين</button>
+    <button class="chip" data-m="unknown">مش متأكد</button>
+  </div>
+  <select id="fadd"><option value="">كل تواريخ الإضافة</option><option value="2026-12-17">2026-12-17</option></select>
+  <select id="fsort"><option value="new">الأحدث إضافة</option><option value="rank">الأقوى ترتيبًا (Tranco)</option>
+    <option value="visits">الأكثر زيارات</option><option value="rd">الأكثر دومينات مرجّعة</option></select>
+  <span class="count" id="cnt2"></span>
+</div>
+<table id="tbl2">
+  <thead><tr><th>#</th><th>الموقع</th><th>تاريخ الإضافة</th><th>ترتيب Tranco</th><th>زيارات/شهر</th>
+  <th>دومينات مرجّعة</th><th>باكلينك</th><th>ارتباطه بمجالنا</th><th>الفايدة المتوقعة</th>
+  <th>سبب الاختيار</th><th>نموذج النشر</th></tr></thead>
+  <tbody>
+<tr data-model="paid" data-added="2026-12-17" data-score="953267" data-visits="1386329" data-rd="13140" data-text="sabq.org صحيفة سبق صحيفة سعودية متوسط: جمهور سعودي ضخم لكن المحتوى إخباري مش شرائي بيقلب سلطة (دومين قوي جدًا) + وعي بالبراند في السعودية، مش زيارات شراء مباشرة 1.39 مليون زيارة شهريًا، 13.1 ألف دومين مرجّع، وترتيب tranco 46.7 ألف — من أقوى المواقع السعودية، وعندها لوحة إعلانات ذاتية paid"><td class="num">1</td><td class="plat"><a class="pname" href="https://sabq.org" target="_blank" rel="noopener nofollow">صحيفة سبق</a><span class="ptype">sabq.org · صحيفة سعودية</span></td><td class="dt">2026-12-17</td><td class="num2">46,733<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">1,386,329<span class="sub">زيارة/شهر · 2026-11-01</span></td><td class="num2">13,140</td><td class="num2">1,938,342</td><td class="notes">متوسط: جمهور سعودي ضخم لكن المحتوى إخباري مش شرائي</td><td class="notes">بيقلب سلطة (دومين قوي جدًا) + وعي بالبراند في السعودية، مش زيارات شراء مباشرة</td><td class="notes why">1.39 مليون زيارة شهريًا، 13.1 ألف دومين مرجّع، وترتيب Tranco 46.7 ألف — من أقوى المواقع السعودية، وعندها لوحة إعلانات ذاتية</td><td><span class="badge s-failed">بيبيع إعلانات/رعاية مدفوعة</span><div class="srcline"><a href="https://sabq.org/advertise" target="_blank" rel="noopener nofollow">الدليل</a><a class="src" href="https://tranco-list.eu/api/ranks/domain/sabq.org" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://www.semrush.com/website/sabq.org/overview/" target="_blank" rel="noopener nofollow">Semrush</a><a class="src" href="https://rdap.org/domain/sabq.org" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="paid" data-added="2026-12-17" data-score="952473" data-visits="14466884" data-rd="20864" data-text="mawdoo3.com موضوع محتوى عام / صحة وغذاء عالي: أكبر موقع محتوى عربي، وصفحات العسل والغذاء عنده بتستقبل بحث يومي بالآلاف لينك من مقال تعليمي عن فوائد العسل أو تخزينه بيجيب زيارات مؤهلة + إشارة سلطة قوية للدومين 14.4 مليون زيارة شهريًا وترتيب tranco داخل أول 50 ألف — أقوى موقع عربي في القائمة من ناحية الوصول والسلطة — وفيه قسم إعلانات معلن على صفحة الاتصال. paid"><td class="num">2</td><td class="plat"><a class="pname" href="https://mawdoo3.com" target="_blank" rel="noopener nofollow">موضوع</a><span class="ptype">mawdoo3.com · محتوى عام / صحة وغذاء</span></td><td class="dt">2026-12-17</td><td class="num2">47,527<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">14,466,884<span class="sub">زيارة/شهر · 2026-11-01</span></td><td class="num2">20,864</td><td class="num2">961,715</td><td class="notes">عالي: أكبر موقع محتوى عربي، وصفحات العسل والغذاء عنده بتستقبل بحث يومي بالآلاف</td><td class="notes">لينك من مقال تعليمي عن فوائد العسل أو تخزينه بيجيب زيارات مؤهلة + إشارة سلطة قوية للدومين</td><td class="notes why">14.4 مليون زيارة شهريًا وترتيب Tranco داخل أول 50 ألف — أقوى موقع عربي في القائمة من ناحية الوصول والسلطة — وفيه قسم إعلانات معلن على صفحة الاتصال.</td><td><span class="badge s-failed">بيبيع إعلانات/رعاية مدفوعة</span><div class="srcline"><a href="https://mawdoo3.com/%D8%A7%D8%AA%D8%B5%D9%84_%D8%A8%D9%86%D8%A7" target="_blank" rel="noopener nofollow">الدليل</a><a class="src" href="https://tranco-list.eu/api/ranks/domain/mawdoo3.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://www.semrush.com/website/mawdoo3.com/overview/" target="_blank" rel="noopener nofollow">Semrush</a><a class="src" href="https://rdap.org/domain/mawdoo3.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="paid" data-added="2026-12-17" data-score="925543" data-visits="0" data-rd="0" data-text="sayidaty.net مجلة سيدتي مجلة نسائية سعودية عالي: قسم مطبخ وأكل ووصفات — أقرب جمهور لاستخدام العسل في الطبخ لينك من مقال وصفات/صحة بيجيب جمهور نسائي سعودي مهتم بالمنتج + سلطة قديمة (دومين من 2000) 74.4 ألف زيارة، ترتيب tranco 74.4 ألف، ودومين عمره 26 سنة — سلطة تراكمية عالية وجمهور سعودي مباشر paid"><td class="num">3</td><td class="plat"><a class="pname" href="https://sayidaty.net" target="_blank" rel="noopener nofollow">مجلة سيدتي</a><span class="ptype">sayidaty.net · مجلة نسائية سعودية</span></td><td class="dt">2026-12-17</td><td class="num2">74,457<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">عالي: قسم مطبخ وأكل ووصفات — أقرب جمهور لاستخدام العسل في الطبخ</td><td class="notes">لينك من مقال وصفات/صحة بيجيب جمهور نسائي سعودي مهتم بالمنتج + سلطة قديمة (دومين من 2000)</td><td class="notes why">74.4 ألف زيارة، ترتيب Tranco 74.4 ألف، ودومين عمره 26 سنة — سلطة تراكمية عالية وجمهور سعودي مباشر</td><td><span class="badge s-failed">بيبيع إعلانات/رعاية مدفوعة</span><div class="srcline"><a href="https://www.sayidaty.net/node/72" target="_blank" rel="noopener nofollow">الدليل</a><a class="src" href="https://tranco-list.eu/api/ranks/domain/sayidaty.net" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://rdap.org/domain/sayidaty.net" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="paid" data-added="2026-12-17" data-score="837879" data-visits="0" data-rd="0" data-text="lahamag.com مجلة لها مجلة نسائية متوسط-عالي: موضة وجمال وصحة، وفيه محتوى أكل ومنزل سلطة جيدة (دومين من 2000) وجمهور عربي كبير، لكن الارتباط بمجال العسل أقل من مواقع الوصفات ترتيب tranco 162 ألف ودومين عمره 26 سنة، وبتستقبل إعلانات عبر وكيل إعلاني (choueiri group) paid"><td class="num">4</td><td class="plat"><a class="pname" href="https://lahamag.com" target="_blank" rel="noopener nofollow">مجلة لها</a><span class="ptype">lahamag.com · مجلة نسائية</span></td><td class="dt">2026-12-17</td><td class="num2">162,121<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">متوسط-عالي: موضة وجمال وصحة، وفيه محتوى أكل ومنزل</td><td class="notes">سلطة جيدة (دومين من 2000) وجمهور عربي كبير، لكن الارتباط بمجال العسل أقل من مواقع الوصفات</td><td class="notes why">ترتيب Tranco 162 ألف ودومين عمره 26 سنة، وبتستقبل إعلانات عبر وكيل إعلاني (Choueiri Group)</td><td><span class="badge s-failed">بيبيع إعلانات/رعاية مدفوعة</span><div class="srcline"><a href="https://www.lahamag.com/yourAds" target="_blank" rel="noopener nofollow">الدليل</a><a class="src" href="https://tranco-list.eu/api/ranks/domain/lahamag.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://rdap.org/domain/lahamag.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="unknown" data-added="2026-12-17" data-score="819126" data-visits="0" data-rd="0" data-text="almrsal.com المرسال محتوى عام متوسط-عالي: مقالات عن فوائد الأعشاب والأغذية — بيستقبل بحث عن العسل لينك من مقال عن فوائد العسل بيجيب زيارات مؤهلة من نفس نوع البحث ترتيب tranco 180 ألف ودومين عمره 13 سنة unknown"><td class="num">5</td><td class="plat"><a class="pname" href="https://almrsal.com" target="_blank" rel="noopener nofollow">المرسال</a><span class="ptype">almrsal.com · محتوى عام</span></td><td class="dt">2026-12-17</td><td class="num2">180,874<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">متوسط-عالي: مقالات عن فوائد الأعشاب والأغذية — بيستقبل بحث عن العسل</td><td class="notes">لينك من مقال عن فوائد العسل بيجيب زيارات مؤهلة من نفس نوع البحث</td><td class="notes why">ترتيب Tranco 180 ألف ودومين عمره 13 سنة</td><td><span class="badge s-skipped">مش متأكد — يحتاج تواصل</span><div class="srcline">—<a class="src" href="https://tranco-list.eu/api/ranks/domain/almrsal.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://rdap.org/domain/almrsal.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="unknown" data-added="2026-12-17" data-score="793376" data-visits="0" data-rd="0" data-text="aljamila.com الجميلة مجلة نسائية متوسط: جمال وموضة وأكل خفيف سلطة قديمة (دومين 1998) وتنويع مصادر — الفايدة أقل في الزيارات الشرائية ترتيب tranco 206 ألف ودومين عمره 27 سنة؛ من أقدم المجلات النسائية العربية على الويب unknown"><td class="num">6</td><td class="plat"><a class="pname" href="https://aljamila.com" target="_blank" rel="noopener nofollow">الجميلة</a><span class="ptype">aljamila.com · مجلة نسائية</span></td><td class="dt">2026-12-17</td><td class="num2">206,624<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">متوسط: جمال وموضة وأكل خفيف</td><td class="notes">سلطة قديمة (دومين 1998) وتنويع مصادر — الفايدة أقل في الزيارات الشرائية</td><td class="notes why">ترتيب Tranco 206 ألف ودومين عمره 27 سنة؛ من أقدم المجلات النسائية العربية على الويب</td><td><span class="badge s-skipped">مش متأكد — يحتاج تواصل</span><div class="srcline">—<a class="src" href="https://tranco-list.eu/api/ranks/domain/aljamila.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://rdap.org/domain/aljamila.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="unknown" data-added="2026-12-17" data-score="634573" data-visits="0" data-rd="0" data-text="arrajol.com الرجل لايف ستايل رجالي منخفض-متوسط: صحة ورياضة وستايل سلطة جيدة وتنويع، لكن الصلة بمجال العسل أضعف ترتيب tranco 365 ألف ودومين عمره 30 سنة — سلطة تراكمية عالية unknown"><td class="num">7</td><td class="plat"><a class="pname" href="https://arrajol.com" target="_blank" rel="noopener nofollow">الرجل</a><span class="ptype">arrajol.com · لايف ستايل رجالي</span></td><td class="dt">2026-12-17</td><td class="num2">365,427<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">منخفض-متوسط: صحة ورياضة وستايل</td><td class="notes">سلطة جيدة وتنويع، لكن الصلة بمجال العسل أضعف</td><td class="notes why">ترتيب Tranco 365 ألف ودومين عمره 30 سنة — سلطة تراكمية عالية</td><td><span class="badge s-skipped">مش متأكد — يحتاج تواصل</span><div class="srcline">—<a class="src" href="https://tranco-list.eu/api/ranks/domain/arrajol.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://rdap.org/domain/arrajol.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="unknown" data-added="2026-12-17" data-score="574533" data-visits="135302" data-rd="8903" data-text="foochia.com فوشيا مجلة نسائية/ترفيه متوسط: لايف ستايل وصحة وجمال سلطة متوسطة وزيارات معتبرة؛ الفايدة الأساسية تنويع مصدر اللينكات بموقع حقيقي مقروء 135 ألف زيارة شهريًا، 8.9 ألف دومين مرجّع، ودومين عمره 11 سنة unknown"><td class="num">8</td><td class="plat"><a class="pname" href="https://foochia.com" target="_blank" rel="noopener nofollow">فوشيا</a><span class="ptype">foochia.com · مجلة نسائية/ترفيه</span></td><td class="dt">2026-12-17</td><td class="num2">425,467<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">135,302<span class="sub">زيارة/شهر · 2026-11-01</span></td><td class="num2">8,903</td><td class="num2">123,206</td><td class="notes">متوسط: لايف ستايل وصحة وجمال</td><td class="notes">سلطة متوسطة وزيارات معتبرة؛ الفايدة الأساسية تنويع مصدر اللينكات بموقع حقيقي مقروء</td><td class="notes why">135 ألف زيارة شهريًا، 8.9 ألف دومين مرجّع، ودومين عمره 11 سنة</td><td><span class="badge s-skipped">مش متأكد — يحتاج تواصل</span><div class="srcline">—<a class="src" href="https://tranco-list.eu/api/ranks/domain/foochia.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://www.semrush.com/website/foochia.com/overview/" target="_blank" rel="noopener nofollow">Semrush</a><a class="src" href="https://rdap.org/domain/foochia.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+<tr data-model="unknown" data-added="2026-12-17" data-score="560524" data-visits="0" data-rd="0" data-text="supermama.me سوبر ماما أمومة وأسرة وغذاء عالي: جمهور أمهات، ومحتوى تغذية وأكل للأطفال لينك من مقال تغذية أو فطور صحي بيوصل لجمهور بيشتري منتجات غذائية ترتيب tranco 439 ألف — جمهور مستهدف قريب من قرار الشراء العائلي unknown"><td class="num">9</td><td class="plat"><a class="pname" href="https://supermama.me" target="_blank" rel="noopener nofollow">سوبر ماما</a><span class="ptype">supermama.me · أمومة وأسرة وغذاء</span></td><td class="dt">2026-12-17</td><td class="num2">439,476<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">عالي: جمهور أمهات، ومحتوى تغذية وأكل للأطفال</td><td class="notes">لينك من مقال تغذية أو فطور صحي بيوصل لجمهور بيشتري منتجات غذائية</td><td class="notes why">ترتيب Tranco 439 ألف — جمهور مستهدف قريب من قرار الشراء العائلي</td><td><span class="badge s-skipped">مش متأكد — يحتاج تواصل</span><div class="srcline">—<a class="src" href="https://tranco-list.eu/api/ranks/domain/supermama.me" target="_blank" rel="noopener nofollow">Tranco</a></div></td></tr>
+<tr data-model="paid" data-added="2026-12-17" data-score="347138" data-visits="0" data-rd="0" data-text="atyabtabkha.com أطيب طبخة وصفات طبخ الأعلى ارتباطًا: موقع وصفات — العسل مكوّن أساسي في مئات الوصفات لينك داخل وصفة أو مقال عن استخدام العسل في الطبخ = أعلى صلة موضوعية ممكنة لموقع عسل ترتيب tranco 652 ألف ودومين عمره 15 سنة — مش الأقوى حجمًا، لكنه الأنسب موضوعيًا في القائمة كلها — وفيه قسم إعلانات معلن على صفحة الاتصال. paid"><td class="num">10</td><td class="plat"><a class="pname" href="https://atyabtabkha.com" target="_blank" rel="noopener nofollow">أطيب طبخة</a><span class="ptype">atyabtabkha.com · وصفات طبخ</span></td><td class="dt">2026-12-17</td><td class="num2">652,862<span class="sub">ترتيب Tranco · 2026-12-16</span></td><td class="num2">—<span class="sub">زيارات: غير متاحة</span></td><td class="num2">—</td><td class="num2">—</td><td class="notes">الأعلى ارتباطًا: موقع وصفات — العسل مكوّن أساسي في مئات الوصفات</td><td class="notes">لينك داخل وصفة أو مقال عن استخدام العسل في الطبخ = أعلى صلة موضوعية ممكنة لموقع عسل</td><td class="notes why">ترتيب Tranco 652 ألف ودومين عمره 15 سنة — مش الأقوى حجمًا، لكنه الأنسب موضوعيًا في القائمة كلها — وفيه قسم إعلانات معلن على صفحة الاتصال.</td><td><span class="badge s-failed">بيبيع إعلانات/رعاية مدفوعة</span><div class="srcline"><a href="https://www.atyabtabkha.com/%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8%d9%86%d8%a7" target="_blank" rel="noopener nofollow">الدليل</a><a class="src" href="https://tranco-list.eu/api/ranks/domain/atyabtabkha.com" target="_blank" rel="noopener nofollow">Tranco</a><a class="src" href="https://rdap.org/domain/atyabtabkha.com" target="_blank" rel="noopener nofollow">RDAP</a></div></td></tr>
+  </tbody>
+</table>
+<footer>
+  <b>منهجية التبويب:</b> القائمة تراكمية — كل يوم تتضاف مواقع جديدة، والقديم ما يتمسحش. الأرقام كلها من مصادر عامة مفتوحة:
+  ترتيب Tranco (tranco-list.eu، بيتحدث يوميًا)، الزيارات والدومينات المرجّعة من صفحة Semrush العامة للدومين، وعمر الدومين من RDAP.
+  أي رقم مش متاح من مصدر موثّق مكتوب «غير متاح» بدل تقدير من غير دليل.
+  <b>عمود نموذج النشر</b> بيقول الموقع بيبيع لينكات مدفوعة ولا بيقبل نشر تحريري حقيقي ولا الاتنين — والدليل مربوط في نفس الخلية.
+  بيع الإعلانات مش معناه بيع لينكات dofollow: الإعلان المدفوع في الغالب بيطلع بلينك nofollow أو بدون لينك. عمود «نموذج النشر» بيوصف اللي الموقع بيعرضه فعلاً على صفحته، والدليل مربوط في نفس الخلية. شراء لينكات تمرّر سلطة الدومين مخالف لسياسات جوجل وممكن يضر الموقع — القرار قرارك، والعمود ده موجود عشان تشوف الصورة كاملة.
+</footer>
+</section>
+</div>
+
+<script>
+(function(){
+  function tabs(){var bt=document.querySelectorAll('.tab');bt.forEach(function(b){b.addEventListener('click',function(){
+    bt.forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+    b.classList.add('on');document.getElementById(b.dataset.p).classList.add('on');});});}
+  tabs();
+  var q=document.getElementById('q'),rows=[].slice.call(document.querySelectorAll('#tbl tbody tr')),
+      chips=document.querySelectorAll('#chips .chip'),ftype=document.getElementById('ftype'),
+      flink=document.getElementById('flink'),fdate=document.getElementById('fdate'),cnt=document.getElementById('cnt'),
+      st={s:'all',q:'',type:'',link:'',date:''};
+  function apply(){var n=0;rows.forEach(function(r){
+    if(!r.dataset.status&&!r.dataset.text)return;var ok=true;
+    if(st.s!=='all'&&r.dataset.status!==st.s)ok=false;
+    if(st.type&&r.dataset.type!==st.type)ok=false;
+    if(st.link&&r.dataset.link!==st.link)ok=false;
+    if(st.date&&r.dataset.date!==st.date)ok=false;
+    if(st.q&&(r.dataset.text||'').indexOf(st.q)===-1)ok=false;
+    r.style.display=ok?'':'none';if(ok)n++;});
+    if(cnt)cnt.textContent=n+' نتيجة';}
+  if(q){q.addEventListener('input',function(){st.q=this.value.trim().toLowerCase();apply();});}
+  chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});
+    c.classList.add('on');st.s=c.dataset.s;apply();});});
+  if(ftype)ftype.addEventListener('change',function(){st.type=this.value;apply();});
+  if(flink)flink.addEventListener('change',function(){st.link=this.value;apply();});
+  if(fdate)fdate.addEventListener('change',function(){st.date=this.value;apply();});
+  apply();
+
+  var q2=document.getElementById('q2'),rows2=[].slice.call(document.querySelectorAll('#tbl2 tbody tr')),
+      chips2=document.querySelectorAll('#chips2 .chip'),fadd=document.getElementById('fadd'),
+      fsort=document.getElementById('fsort'),cnt2=document.getElementById('cnt2'),
+      s2={m:'all',q:'',add:''};
+  function num(r,k){var v=parseFloat(r.dataset[k]||'0');return isNaN(v)?0:v;}
+  function apply2(){var n=0;rows2.forEach(function(r){
+    if(!r.dataset.model&&!r.dataset.text)return;var ok=true;
+    if(s2.m!=='all'&&r.dataset.model!==s2.m)ok=false;
+    if(s2.add&&r.dataset.added!==s2.add)ok=false;
+    if(s2.q&&(r.dataset.text||'').indexOf(s2.q)===-1)ok=false;
+    r.style.display=ok?'':'none';if(ok)n++;});
+    if(cnt2)cnt2.textContent=n+' موقع';}
+  if(q2)q2.addEventListener('input',function(){s2.q=this.value.trim().toLowerCase();apply2();});
+  chips2.forEach(function(c){c.addEventListener('click',function(){chips2.forEach(function(x){x.classList.remove('on')});
+    c.classList.add('on');s2.m=c.dataset.m;apply2();});});
+  if(fadd)fadd.addEventListener('change',function(){s2.add=this.value;apply2();});
+  if(fsort)fsort.addEventListener('change',function(){
+    var mode=this.value,tb=document.querySelector('#tbl2 tbody');
+    var arr=rows2.slice();
+    arr.sort(function(a,b){
+      if(mode==='rank'){var ra=num(a,'score'),rb=num(b,'score');return rb-ra;}
+      if(mode==='visits'){return num(b,'visits')-num(a,'visits');}
+      if(mode==='rd'){return num(b,'rd')-num(a,'rd');}
+      return (b.dataset.added||'').localeCompare(a.dataset.added||'');});
+    arr.forEach(function(r){tb.appendChild(r);});});
+  apply2();
+})();
+</script>
+</body>
+</html>
