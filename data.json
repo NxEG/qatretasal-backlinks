@@ -33,7 +33,7 @@
       "anchor": "",
       "target": "https://qatretasal.com/",
       "link_type": "unknown",
-      "notes": "الحساب اتعمل واتأكد الإيميل. صفحة Profile لسه محتاجة بناء ونشر — وقت المتصفح خلص قبل ما تخلص.",
+      "notes": "الحساب اتعمل واتأكد الإيميل، والدخول للـdashboard شغال. محرر الصفحة اتفتح على قالب فاضي بس الصفحة لم تُبنَ وتُنشر — محتاجة جولة كاملة.",
       "evidence": "",
       "ts": "2026-12-17T11:06:42"
     },
@@ -111,6 +111,36 @@
       "notes": "فورم التسجيل رفض إنشاء الحساب مرتين (رسالة: We couldn't create your account) — غالبًا captcha مخفي أو قاعدة باسورد. اتجرب مرتين وسُجّل فشل.",
       "evidence": "",
       "ts": "2026-12-17T11:09:02"
+    },
+    {
+      "id": "2026-12-17-blogger-com",
+      "date": "2026-12-17",
+      "platform": "Blogger (Google)",
+      "domain": "blogger.com",
+      "type": "blog",
+      "status": "failed",
+      "profile_url": "",
+      "anchor": "",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "دخلت بجلسة جوجل (ahmedashour3039) بعد كلمة السر، ووصلت لآخر خطوة في إنشاء المدونة (العنوان + qatretasalhoney.blogspot.com) لكن خطوة «الاسم المعروض» بترفض بحطأ «تعذّر تعديل الاسم المعروض» ٣ مرات — المدونة لم تُنشأ.",
+      "evidence": "",
+      "ts": "2026-12-17T11:56:24"
+    },
+    {
+      "id": "2026-12-17-sites-google-com",
+      "date": "2026-12-17",
+      "platform": "Google Sites",
+      "domain": "sites.google.com",
+      "type": "web2.0",
+      "status": "pending",
+      "profile_url": "",
+      "anchor": "",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "الجلسة شغالة والدخول تمام، لكن محرر الموقع لم يفتح (بقيت على صفحة اختيار القالب) — محتاج جولة تانية.",
+      "evidence": "",
+      "ts": "2026-12-17T11:56:24"
     }
   ]
 }
