@@ -28,14 +28,14 @@
       "platform": "Carrd",
       "domain": "carrd.com",
       "type": "web2.0",
-      "status": "pending",
-      "profile_url": "https://carrd.com/dashboard",
-      "anchor": "",
+      "status": "published",
+      "profile_url": "https://qatretasal.carrd.co/",
+      "anchor": "زيارة المتجر",
       "target": "https://qatretasal.com/",
-      "link_type": "unknown",
-      "notes": "الحساب اتعمل واتأكد الإيميل، والدخول للـdashboard شغال. محرر الصفحة اتفتح على قالب فاضي بس الصفحة لم تُبنَ وتُنشر — محتاجة جولة كاملة.",
+      "link_type": "direct",
+      "notes": "صفحة Carrd حقيقية: اسم المتجر + وصفه + لينك مباشر للمتجر (href مباشر بدون redirect، اتأكدت منه في الـHTML المنشور). المحرر بيحط المحتوى جوه heading واحد، فالقيمة السيو محدودة لكن اللينك مباشر ودو-فولو.",
       "evidence": "",
-      "ts": "2026-12-17T11:06:42"
+      "ts": "2026-12-17T12:59:00"
     },
     {
       "id": "2026-12-17-about-me",
