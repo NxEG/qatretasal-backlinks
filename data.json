@@ -183,9 +183,9 @@
       "anchor": "قطرة عسل",
       "target": "https://qatretasal.com/",
       "link_type": "unknown",
-      "notes": "الحساب اتعمل واتأكد تسجيل الدخول بالباسورد المخزّن. الصفحة اسمها «قطرة عسل — متجر العسل الطبيعي ومشتقاته» وفيها بوك مارك للمتجر. مشاركة الرابط متوقفة مؤقتًا لحسابات جديدة (مكافحة سبام: «link sharing will be enabled after a short waiting period»)، فالصفحة لسه private ومش باكلينك حي — يتراجع بعد شوية.",
+      "notes": "الحساب اتعمل واتأكد تسجيل الدخول بالباسورد المخزّن. الصفحة «قطرة عسل — متجر العسل الطبيعي ومشتقاته» فيها بوك مارك للمتجر. مشاركة الرابط لسه متوقفة لحسابات جديدة (رسالة المنصة: link sharing is temporarily disabled… check back in a few hours) — اتأكدت تاني الساعة ١:٥٠ ظهر ١٨ ديسمبر وبرضه مقفولة، فالصفحة private ومش باكلينك حي لحد ما تتفتح.",
       "evidence": "",
-      "ts": "2026-12-18T09:32:09"
+      "ts": "2026-12-18T13:51:00"
     },
     {
       "id": "2026-12-18-neocities-org",
@@ -201,6 +201,21 @@
       "notes": "التسجيل واقف على كابتشا Cloudflare التفاعلية (اختيار الأشكال على مرحلتين) — محاولتين ومرّت neither. كمان الإيميل titotarek909050@gmail.com مسجل قبل كده على الموقع من محاولة قديمة ومفيش مسار استرجاع باسورد شغال (reset_password بترجع 404).",
       "evidence": "",
       "ts": "2026-12-18T09:32:09"
+    },
+    {
+      "id": "2026-12-18-wakelet-com",
+      "date": "2026-12-18",
+      "platform": "Wakelet",
+      "domain": "wakelet.com",
+      "type": "bookmark",
+      "status": "published",
+      "profile_url": "https://wakelet.com/wake/gvrgwANP_6Pb2OtYSCh2N",
+      "anchor": "قطرة عسل",
+      "target": "https://qatretasal.com/",
+      "link_type": "nofollow",
+      "notes": "كولكشن عام اسمه «قطرة عسل — متجر العسل الطبيعي ومشتقاته» فيه وصف المتجر وكارت رابط qatretasal.com. الرابط اتأكد من الـDOM على الصفحة الحية: href=https://qatretasal.com/ وrel=nofollow ugc — يعني باكلينك حي بس nofollow. الصفحة بترجع 200 من غير إعادة توجيه لتسجيل الدخول.",
+      "evidence": "",
+      "ts": "2026-12-18T13:55:13"
     }
   ]
 }
