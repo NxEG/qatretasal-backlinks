@@ -216,6 +216,21 @@
       "notes": "كولكشن عام اسمه «قطرة عسل — متجر العسل الطبيعي ومشتقاته» فيه وصف المتجر وكارت رابط qatretasal.com. الرابط اتأكد من الـDOM على الصفحة الحية: href=https://qatretasal.com/ وrel=nofollow ugc — يعني باكلينك حي بس nofollow. الصفحة بترجع 200 من غير إعادة توجيه لتسجيل الدخول.",
       "evidence": "",
       "ts": "2026-12-18T13:55:13"
+    },
+    {
+      "id": "2026-12-18-symbaloo-com",
+      "date": "2026-12-18",
+      "platform": "Symbaloo",
+      "domain": "symbaloo.com",
+      "type": "bookmark",
+      "status": "failed",
+      "profile_url": "https://www.symbaloo.com/signup/personal",
+      "anchor": "",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "التسجيل الشخصي المجاني واقف على كابتشا غير مرئية (invisible reCAPTCHA): الفورم متملي صح (إيميل + اسم + باسورد + الموافقة على الشروط) و«Register Now!» بيرجع «Captcha validation failed» مرتين. مفيش عنصر كابتشا ظاهر أتحل. الباسورد محفوظ في الخزنة باسم «Symbaloo — Qatret Asal» لحد ما نجرب تاني.",
+      "evidence": "",
+      "ts": "2026-12-18T13:56:25"
     }
   ]
 }
