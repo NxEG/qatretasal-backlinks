@@ -171,6 +171,36 @@
       "notes": "مقال أصلي بالعربي (أنواع العسل في السعودية، ~٥٥٨ كلمة) منشور على بروفايل المتجر، وفيه لينكين: واحد بنص «قطرة عسل» وواحد بالرابط في آخر المقال. مهم: ميديم بيمرّر اللينكين عبر medium.com/r/?url= فالقيمة السيو محدودة، لكن المقال حقيقي ومنشور للعامة على بروفايل باسم المتجر.",
       "evidence": "",
       "ts": "2026-12-17T15:54:00"
+    },
+    {
+      "id": "2026-12-18-start-me",
+      "date": "2026-12-18",
+      "platform": "start.me",
+      "domain": "start.me",
+      "type": "bookmark",
+      "status": "pending",
+      "profile_url": "https://start.me/p/OwlKd6",
+      "anchor": "قطرة عسل",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "الحساب اتعمل واتأكد تسجيل الدخول بالباسورد المخزّن. الصفحة اسمها «قطرة عسل — متجر العسل الطبيعي ومشتقاته» وفيها بوك مارك للمتجر. مشاركة الرابط متوقفة مؤقتًا لحسابات جديدة (مكافحة سبام: «link sharing will be enabled after a short waiting period»)، فالصفحة لسه private ومش باكلينك حي — يتراجع بعد شوية.",
+      "evidence": "",
+      "ts": "2026-12-18T09:32:09"
+    },
+    {
+      "id": "2026-12-18-neocities-org",
+      "date": "2026-12-18",
+      "platform": "Neocities",
+      "domain": "neocities.org",
+      "type": "web2.0",
+      "status": "failed",
+      "profile_url": "https://neocities.org/",
+      "anchor": "",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "التسجيل واقف على كابتشا Cloudflare التفاعلية (اختيار الأشكال على مرحلتين) — محاولتين ومرّت neither. كمان الإيميل titotarek909050@gmail.com مسجل قبل كده على الموقع من محاولة قديمة ومفيش مسار استرجاع باسورد شغال (reset_password بترجع 404).",
+      "evidence": "",
+      "ts": "2026-12-18T09:32:09"
     }
   ]
 }
