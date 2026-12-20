@@ -456,6 +456,21 @@
       "notes": "فشل: الحساب اتعمل والموقع المجاني qatretasal.wordpress.com اتعمل (الباسورد في الخزنة: WordPress.com — Qatret Asal)، لكن محرر البلوكس بتاع ووردبريس مش بيستقبل الكتابة بالأتمتة — العنوان والنص مش بيتسجلوا وزرار Publish مش بينشر. الموقع فاضي دلوقتي (مفيش محتوى ولا لينك). محتاج كتابة يدوية.",
       "evidence": "https://qatretasal.wordpress.com/",
       "ts": "2026-12-20T12:20:46"
+    },
+    {
+      "id": "2026-12-20-gravatar-com",
+      "date": "2026-12-20",
+      "platform": "Gravatar",
+      "domain": "gravatar.com",
+      "type": "web2.0",
+      "status": "published",
+      "profile_url": "https://gravatar.com/titotarek909050",
+      "anchor": "قطرة عسل | عسل طبيعي فاخر ومشتقاته",
+      "target": "https://qatretasal.com/",
+      "link_type": "nofollow",
+      "notes": "بروفايل دائم على Gravatar (بيظهر مع الإيميل على مواقع كتير): الاسم «قطرة عسل»، الأفاتار لوجو المتجر، البايو بوصف المتجر، ولينك qatretasal.com في قسم Links. الدليل من HTML الصفحة العامة: <a href=\"https://qatretasal.com/\" rel=\"me nofollow noreferrer\" target=\"_blank\"> — لينك حي بس nofollow. الصفحة بتتقرأ من غير تسجيل دخول. الحساب اتعمل من حساب WordPress.com (titotarek909050@gmail.com) بعد تأكيد الإيميل، والباسورد في الخزنة (WordPress.com — Qatret Asal).",
+      "evidence": "https://gravatar.com/titotarek909050",
+      "ts": "2026-12-20T12:27:46"
     }
   ]
 }
