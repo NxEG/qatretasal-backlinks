@@ -426,6 +426,21 @@
       "notes": "متخطى: دخلت بحساب جديد عن طريق رمز تحقق على الإيميل (titotarek909050@gmail.com) ووصلت لمعالج إضافة المنشأة، لكن الخطوة الأولى بتطلب «رقم السجل التجاري — ١٠ أرقام» وإجباري عشان المنشأة تظهر في الدليل. مفيش سجل تجاري عندنا ومش هخترع رقم. الحساب موجود ومسجل، بس مفيش منشأة ولا لينك.",
       "evidence": "https://fahras.biz/ar/add-business",
       "ts": "2026-12-20T09:55:08"
+    },
+    {
+      "id": "2026-12-20-findsaudi-com",
+      "date": "2026-12-20",
+      "platform": "FindSaudi دليل الشركات السعودية",
+      "domain": "findsaudi.com",
+      "type": "directory",
+      "status": "pending",
+      "profile_url": "https://www.findsaudi.com/",
+      "anchor": "قطرة عسل",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "الحساب اتعمل واتأكد الإيميل (رمز ٦ أرقام من info@findsaudi.com) والباسورد في الخزنة (FindSaudi — Qatret Asal)، واسم الحساب «قطرة عسل». لما رحت أضيف المنشأة الموقع طلب **تأكيد رقم موبايل برمز SMS** قبل ما يفتح استمارة المنشأة — مش عندي وصول للرسائل، ومش هبعت كود على تليفون أحمد من غير ما يعرف. مفيش منشأة ولا لينك لحد ما الرقم يتأكد.",
+      "evidence": "https://www.findsaudi.com/business/verify-mobile",
+      "ts": "2026-12-20T09:58:29"
     }
   ]
 }
