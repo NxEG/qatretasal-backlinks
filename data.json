@@ -39,7 +39,7 @@
   },
   {
    "id": "2026-12-17-about-me",
-   "date": "2026-12-17",
+   "date": "2026-12-20",
    "platform": "about.me",
    "domain": "about.me",
    "type": "web2.0",
@@ -48,9 +48,10 @@
    "anchor": "",
    "target": "https://qatretasal.com/",
    "link_type": "unknown",
-   "notes": "التسجيل بقى عبر فيسبوك/جوجل فقط (مفيش إيميل)، وصفحة التسجيل بتطلع خطأ reCAPTCHA Enterprise quota. محتاج جلسة جوجل.",
+   "notes": "https://about.me/signup بيفتح صفحة فيها النافبار بس (Features/Pricing/Log In) ومفيش أي فورم تسجيل في الـDOM ولا iframe. المحاولة السابقة كان السبب فيها إن التسجيل بقى عبر فيسبوك/جوجل بس مع خطأ reCAPTCHA Enterprise quota. اتجرب تاني ٢٠ ديسمبر وبرضه مفيش فورم — مسجّل فشل.",
    "evidence": "",
-   "ts": "2026-12-17T11:06:42"
+   "ts": "2026-12-17T11:06:42",
+   "last_attempt": "2026-12-20"
   },
   {
    "id": "2026-12-17-wordpress-com",
