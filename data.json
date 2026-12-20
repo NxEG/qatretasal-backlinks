@@ -9,17 +9,17 @@
  "entries": [
   {
    "id": "2026-12-17-plurk-com",
-   "date": "2026-12-17",
+   "date": "2026-12-20",
    "platform": "Plurk",
    "domain": "plurk.com",
    "type": "social",
-   "status": "pending",
-   "profile_url": "https://www.plurk.com/qatretasal",
-   "anchor": "https://qatretasal.com/",
+   "status": "published",
+   "profile_url": "https://www.plurk.com/p/3jj99irraz",
+   "anchor": "قطرة عسل | عسل طبيعي فاخر ومشتقاته",
    "target": "https://qatretasal.com/",
-   "link_type": "unknown",
-   "notes": "حساب اتعمل واتأكد الإيميل، والبايو فيه وصف المتجر والرابط. بليرك بتحجب اللينكات الخارجية أول ٣ أيام من التسجيل (شرط المنصة) — يتراجع ٢٠ ديسمبر.",
-   "evidence": "",
+   "link_type": "nofollow",
+   "notes": "الحساب qatretasal دخلت عليه بالباسورد من الخزنة، ونُشر بوست عام بالنص العربي للمتجر مع رابط https://qatretasal.com/ . اتأكدت من الـDOM على الصفحة الحية: <a href=\"https://qatretasal.com/\" rel=\"nofollow\" target=\"_blank\"> — يعني لينك حي بس nofollow. البوست العام: https://www.plurk.com/p/3jj99irraz (إحصائيات البروفايل بقت Plurks: 1)، والصفحة بتتقرأ من غير تسجيل دخول. ملاحظة: لينك «About» في البروفايل نص عادي مش هايبرلينك، فاللينك الحقيقي جه من البوست.",
+   "evidence": "https://www.plurk.com/p/3jj99irraz",
    "ts": "2026-12-17T11:06:42"
   },
   {
