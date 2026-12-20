@@ -273,7 +273,8 @@
    "evidence_url": "https://www.arageek.com/partner-with",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 74464
+   "score": 74464,
+   "evidence_scope": "site"
   },
   {
    "domain": "mhtwyat.com",
@@ -323,7 +324,8 @@
    "evidence_url": "https://7awi.com/layalina-magazine-ads/",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 2795764
+   "score": 2795764,
+   "evidence_scope": "site"
   },
   {
    "domain": "nawa3em.com",
@@ -348,7 +350,8 @@
    "evidence_url": "https://dms-cg.com/our-partners/nawa3em-com",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 1868029
+   "score": 1868029,
+   "evidence_scope": "site"
   },
   {
    "domain": "hyatok.com",
@@ -423,7 +426,8 @@
    "evidence_url": "https://subscribe.okaz.com.sa/adv",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 2957299
+   "score": 2957299,
+   "evidence_scope": "site"
   },
   {
    "domain": "aleqt.com",
@@ -442,13 +446,14 @@
    "age_source": "https://rdap.org/domain/aleqt.com",
    "relevance": "منخفض: جمهور اقتصادي/استثماري، ومحتوى العسل مش مناسب لتحريرهم",
    "benefit": "الفايدة الوحيدة هتكون لينك من دومين قوي، ومش بيجيب جمهور للمتجر",
-   "why": "مفيش صفحة إعلان أو أسعار رعاية على الموقع نفسه (اللي ظهر وسطاء خارجيون بس)، ومفيش مسار محتوى تحريري لموضوع زي العسل — فنتخطاه بدل ما ندفع لوسيط مقابل لينك بلا صلة.",
-   "model": "avoid",
-   "cat": "avoid",
-   "evidence_url": "https://www.aleqt.com/",
+   "why": "إعلانات عبر وسطاء خارجيين فقط (advertonclick / masscom / adspotfinder) — **مفيش دليل من الموقع نفسه**، فالصف معلَّم كمدفوع-عن-طريق-وسيط. أحمد قال «أي نشر مدفوع تجاهله»، فمفيش تنفيذ ولا دفع عندهم؛ الصف موجود للمعلومة بس.",
+   "model": "paid",
+   "cat": "paid",
+   "evidence_url": "https://adspotfinder.com/al-eqtisiah",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 2849634
+   "score": 2849634,
+   "evidence_scope": "intermediary"
   },
   {
    "domain": "alriyadh.com",
@@ -473,7 +478,8 @@
    "evidence_url": "https://alriyadh.com/page/adv",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 2918169
+   "score": 2918169,
+   "evidence_scope": "site"
   },
   {
    "domain": "almowaten.net",
@@ -492,13 +498,14 @@
    "age_source": "https://rdap.org/domain/almowaten.net",
    "relevance": "منخفض: صحيفة أخبار، ومفيش قسم تغذية/غذاء يناسب موضوع المتجر",
    "benefit": "لينك بدومين إخباري، لكن من غير جمهور مستهدف حقيقي",
-   "why": "مفيش صفحة إعلانات أو أسعار رعاية على الموقع نفسه (الظاهر وسطاء خارجيون بس)، والمسار الوحيد «اتصل بنا» — فنتخطاه بدل ما ندفع لوسيط مقابل لينك بلا صلة.",
-   "model": "avoid",
-   "cat": "avoid",
-   "evidence_url": "https://www.almowaten.net/%D8%A5%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7/",
+   "why": "إعلانات عبر وسطاء خارجيين فقط (adspotfinder) — **مفيش دليل من الموقع نفسه**، فالصف معلَّم كمدفوع-عن-طريق-وسيط. أحمد قال «أي نشر مدفوع تجاهله»، فمفيش تنفيذ ولا دفع عندهم؛ الصف موجود للمعلومة بس.",
+   "model": "paid",
+   "cat": "paid",
+   "evidence_url": "https://adspotfinder.com/almowaten",
    "confirmed": true,
    "checked_at": "2026-12-20",
-   "score": 2614483
+   "score": 2614483,
+   "evidence_scope": "intermediary"
   }
  ]
 }
