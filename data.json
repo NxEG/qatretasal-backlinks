@@ -524,12 +524,12 @@
       "platform": "Webnode",
       "domain": "webnode.page",
       "type": "web2.0",
-      "status": "published",
+      "status": "skipped",
       "profile_url": "https://honey-shop-jlspse.webnode.page/",
       "anchor": "https://qatretasal.com/",
       "target": "https://qatretasal.com/",
       "link_type": "nofollow",
-      "notes": "اتعمل حساب جديد (Webnode — Qatret Asal في الخزنة) وموقع مجاني بالـAI builder على honey-shop-jlspse.webnode.page، واتنشر. اللينك في الفوتر ظاهر على الصفحة العامة: <a href=\"https://qatretasal.com/\" rel=\"nofollow\" target=\"_blank\"> — يعني nofollow من الباقة المجانية. ملاحظة: الباقة المجانية بتنشر ٣ صفحات بس من ٦، فصفحة Contact فضلت مش منشورة واللينك اتحط في الفوتر اللي بيظهر على كل الصفحات المنشورة.",
+      "notes": "الموقع اتنشر فعلًا على honey-shop-jlspse.webnode.page، بس القالب بتاعه قالب زهور فيه ٨ منتجات تجريبية بأسعار بالريال (Wedding bouquet 29.00 SAR...) ونصوص Lorem Ipsum. محرر Webnode المجاني مش بيسمح بمسح المنتجات دي ولا القسم بتاعها، وده محتوى وهمي على صفحة عامة — فطبقًا لقاعدة إن لينك على صفحة فيها كلام غلط مش باكلينك، الصفحة اتشالت من قائمة المنشور ومش محسوبة في الأرقام. اللينك نفسه كان nofollow أصلًا. محتاج يتشال/يتقفل في جولة جاية.",
       "evidence": "https://honey-shop-jlspse.webnode.page/",
       "ts": "2026-12-22T09:47:50"
     },
@@ -544,7 +544,7 @@
       "anchor": "https://qatretasal.com/",
       "target": "https://qatretasal.com/",
       "link_type": "dofollow",
-      "notes": "موقع مجاني بالـAI builder على الساب دومين 6b2a2b786bc55.site123.me، واتنشر. اللينك في الفوتر: <a href=\"https://qatretasal.com/\" target=\"_blank\" rel=\"noopener noreferrer\"> — مفيش nofollow، يعني dofollow. الحساب اتسجل على إيميل titotarek909050@gmail.com والباسورد في الخزنة (Site123 — Qatret Asal). الصفحة فيها بيانات منتجات تجريبية من البيلدر مش من المتجر.",
+      "notes": "موقع مجاني بالـAI builder على الساب دومين 6b2a2b786bc55.site123.me، واتنشر. اللينك في الفوتر: <a href=\"https://qatretasal.com/\" target=\"_blank\" rel=\"noopener noreferrer\"> — مفيش nofollow، يعني dofollow. الحساب اتسجل على إيميل titotarek909050@gmail.com والباسورد في الخزنة (Site123 — Qatret Asal). الصفحة فيها بيانات منتجات تجريبية من البيلدر مش من المتجر. — بعد المراجعة: المنتجات والأسعار التجريبية اللي كان البيلدر حاططها اتمسحت، وكمان آراء العملاء الوهمية والتفاصيل والإيميل المخترعين. اتأكدت من الصفحة الحية إن مفيش أي سعر ولا منتج ولا رأي وهمي، والفوتر فيه اللينك dofollow زي ما هو.",
       "evidence": "https://6b2a2b786bc55.site123.me/",
       "ts": "2026-12-22T09:52:52"
     }
