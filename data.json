@@ -529,7 +529,7 @@
       "anchor": "https://qatretasal.com/",
       "target": "https://qatretasal.com/",
       "link_type": "nofollow",
-      "notes": "الموقع اتنشر فعلًا على honey-shop-jlspse.webnode.page، بس القالب بتاعه قالب زهور فيه ٨ منتجات تجريبية بأسعار بالريال (Wedding bouquet 29.00 SAR...) ونصوص Lorem Ipsum. محرر Webnode المجاني مش بيسمح بمسح المنتجات دي ولا القسم بتاعها، وده محتوى وهمي على صفحة عامة — فطبقًا لقاعدة إن لينك على صفحة فيها كلام غلط مش باكلينك، الصفحة اتشالت من قائمة المنشور ومش محسوبة في الأرقام. اللينك نفسه كان nofollow أصلًا. محتاج يتشال/يتقفل في جولة جاية.",
+      "notes": "الموقع اتنشر فعلًا على honey-shop-jlspse.webnode.page، بس القالب بتاعه قالب زهور فيه ٨ منتجات تجريبية بأسعار بالريال (Wedding bouquet 29.00 SAR...) ونصوص Lorem Ipsum. محرر Webnode المجاني مش بيسمح بمسح المنتجات دي ولا القسم بتاعها، وده محتوى وهمي على صفحة عامة — فطبقًا لقاعدة إن لينك على صفحة فيها كلام غلط مش باكلينك، الصفحة اتشالت من قائمة المنشور ومش محسوبة في الأرقام. اللينك نفسه كان nofollow أصلًا. محتاج يتشال/يتقفل في جولة جاية. — ٢٣ ديسمبر: اتحاول حذف/إلغاء نشر الموقع من My projects ومن Store settings ومن Settings في المحرر، ومفيش أي خيار حذف أو إلغاء نشر متاح في الباقة المجانية. الحالة النهائية: مستحيل الحذف في الباقة المجانية — الصفحة لسه live على honey-shop-jlspse.webnode.page ومش محسوبة كباكلينك.",
       "evidence": "https://honey-shop-jlspse.webnode.page/",
       "ts": "2026-12-22T09:47:50"
     },
@@ -554,14 +554,29 @@
       "platform": "Tilda",
       "domain": "tilda.cc",
       "type": "web2.0",
-      "status": "pending",
+      "status": "skipped",
       "profile_url": "https://tilda.cc/page/?pageid=492732003",
       "anchor": "https://qatretasal.com/",
       "target": "https://qatretasal.com/",
       "link_type": "unknown",
-      "notes": "الحساب اتعمل (titotarek909050@gmail.com، الباسورد في الخزنة: Tilda — Qatret Asal) والمشروع قطرة عسل (projectid 69971303) واتعمل Blank page (pageid 492732003). اتضاف بلوك Text ولسه المحتوى واللينك والنشر ما اتعملوش — الجولة الجاية تكمّل: تعديل البلوك بوصف المتجر + لينك qatretasal.com، وبعدين Publish على ساب دومين tilda.ws.",
+      "notes": "الحساب اتعمل واتأكد الإيميل من رسالة Tilda، والصفحة اتجهزت بالكامل: بلوك نص فيه وصف المتجر + لينك https://qatretasal.com/ (اتأكدت منه في محرر الصفحة). بس Tilda بترفض تنشر أي صفحة مجانية قبل «تأكيد رقم الموبايل» بكود SMS — وده محتاج تدخّل من صاحب الرقم، فاتسجلت متخطاة ومش محسوبة. لو رقم أحمد اتأكد في أي وقت، النشر خطوة واحدة: https://tilda.cc/page/?pageid=492732003 → Publish → العنوان qatretasal.tilda.ws.",
       "evidence": "",
       "ts": "2026-12-22T10:07:18"
+    },
+    {
+      "id": "2026-12-23-portfoliobox-net",
+      "date": "2026-12-23",
+      "platform": "Portfoliobox",
+      "domain": "portfoliobox.net",
+      "type": "web2.0",
+      "status": "pending",
+      "profile_url": "https://account.portfoliobox.com/pb7/admin/#/qatretasal",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "الحساب اتعمل (titotarek909050@gmail.com، الباسورد في الخزنة: Portfoliobox — Qatret Asal) على الباقة المجانية بدون كارت، واتعملت صفحة qatretasal باسم «قطرة عسل». اتضاف قسم Text لكن محرر pb7 مش بيعرض حقول قابلة للتعديل للأتمتة (مفيش contenteditable ولا input)، فالنص الافتراضي لسه مكانه والنشر ما اتعملش. الجولة الجاية تكمّل تحرير القسم + Publish.",
+      "evidence": "",
+      "ts": "2026-12-23T09:55:02"
     }
   ]
 }
