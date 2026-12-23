@@ -577,6 +577,21 @@
       "notes": "الحساب اتعمل (titotarek909050@gmail.com، الباسورد في الخزنة: Portfoliobox — Qatret Asal) على الباقة المجانية بدون كارت، واتعملت صفحة qatretasal باسم «قطرة عسل». اتضاف قسم Text لكن محرر pb7 مش بيعرض حقول قابلة للتعديل للأتمتة (مفيش contenteditable ولا input)، فالنص الافتراضي لسه مكانه والنشر ما اتعملش. الجولة الجاية تكمّل تحرير القسم + Publish.",
       "evidence": "",
       "ts": "2026-12-23T09:55:02"
+    },
+    {
+      "id": "2026-12-23-bio-link",
+      "date": "2026-12-23",
+      "platform": "Bio Link",
+      "domain": "bio.link",
+      "type": "social",
+      "status": "skipped",
+      "profile_url": "https://app.bio.link",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "اتسجل حساب واتأكد الإيميل بكود OTP، واتعمل بروفايل qatretasalstore باسم «قطرة عسل» واتضاف فيه لينك https://qatretasal.com/. بس بعد الـonboarding بيطلب باقة مدفوعة (تجربة ٧ أيام ببيانات دفع وبعدها 8.99 دولار شهري) قبل النشر، والصفحة العامة bio.link/qatretasalstore مش موجودة. متخطى كمدفوع — مفيش دفع ومفيش بيانات كارت.",
+      "evidence": "",
+      "ts": "2026-12-23T10:00:24"
     }
   ]
 }
