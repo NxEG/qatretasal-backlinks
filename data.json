@@ -592,6 +592,21 @@
       "notes": "اتسجل حساب واتأكد الإيميل بكود OTP، واتعمل بروفايل qatretasalstore باسم «قطرة عسل» واتضاف فيه لينك https://qatretasal.com/. بس بعد الـonboarding بيطلب باقة مدفوعة (تجربة ٧ أيام ببيانات دفع وبعدها 8.99 دولار شهري) قبل النشر، والصفحة العامة bio.link/qatretasalstore مش موجودة. متخطى كمدفوع — مفيش دفع ومفيش بيانات كارت.",
       "evidence": "",
       "ts": "2026-12-23T10:00:24"
+    },
+    {
+      "id": "2026-12-23-weblium-site",
+      "date": "2026-12-23",
+      "platform": "Weblium",
+      "domain": "weblium.site",
+      "type": "web2.0",
+      "status": "pending",
+      "profile_url": "https://app.weblium.com/editor/website/6b2b80660bf5a386ae77d1d4",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "الحساب اتعمل (titotarek909050@gmail.com، الباسورد في الخزنة: Weblium — Qatret Asal) واتعمل موقع Blank website على الساب دومين المجاني ob015.weblium.site. المحرر فتح بس السؤال الترحيبي (Have you created websites before?) لسه على الشاشة، فمفيش محتوى ولا نشر. الجولة الجاية تكمّل: Add Block → Text بوصف المتجر + لينك qatretasal.com، وبعدين Publish.",
+      "evidence": "",
+      "ts": "2026-12-23T10:04:27"
     }
   ]
 }
