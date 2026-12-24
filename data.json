@@ -652,6 +652,51 @@
       "notes": "فشل: الفورم متملي بالكامل (اسم، رابط، وصف، قسم مواقع بيع وشراء، السعودية، إيميل) وكابتشا حسابية صح، والموقع رد: «تم رفض الطلب (اشتباه في إرسال آلي)». بيمنع الإرسال الآلي.",
       "evidence": "",
       "ts": "2026-12-24T10:08:12"
+    },
+    {
+      "id": "2026-12-24-directoryksa-com",
+      "date": "2026-12-24",
+      "platform": "DirectoryKSA directoryksa.com",
+      "domain": "directoryksa.com",
+      "type": "directory",
+      "status": "failed",
+      "profile_url": "https://www.directoryksa.com/register",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "الحساب اتعمل فعلاً (titotarek909050@gmail.com، الباسورد في الخزنة: DirectoryKSA — Qatret Asal) والدليل مجاني وبيسمح بالوصف والموقع، بس **التفعيل بالإيميل مش بيكمل**: رابط التفعيل بيرجع 403 (اتستهلك من تتبع awstrack)، وإعادة الإرسال بتعمل نفس التوكن الميت، والصفحة بتفضل على «فعّل بريدك». فشل — محتاج تسجيل يدوي.",
+      "evidence": "",
+      "ts": "2026-12-24T10:13:32"
+    },
+    {
+      "id": "2026-12-24-ksadirectory-net",
+      "date": "2026-12-24",
+      "platform": "دليل الشركات السعودية ksadirectory.net",
+      "domain": "ksadirectory.net",
+      "type": "directory",
+      "status": "skipped",
+      "profile_url": "https://ksadirectory.net/?page_id=104",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "متخطى: صفحة «أضف منشأة» مفيش فيها أي فورم إضافة — بس أقسام و«باقات الاشتراك» وطلب تواصل. الإدراج مش ذاتي ومش مجاني، فمش هندفع.",
+      "evidence": "",
+      "ts": "2026-12-24T10:14:22"
+    },
+    {
+      "id": "2026-12-24-sa-chrkat-com",
+      "date": "2026-12-24",
+      "platform": "شركات كوم السعودية sa.chrkat.com",
+      "domain": "sa.chrkat.com",
+      "type": "directory",
+      "status": "published",
+      "profile_url": "https://sa.chrkat.com/company/qatretasal/",
+      "anchor": "زيارة الموقع",
+      "target": "https://qatretasal.com/",
+      "link_type": "nofollow",
+      "notes": "دليل شركات سعودي مجاني: اتسجل حساب (qatretasal، الباسورد في الخزنة: Chrkat KSA — Qatret Asal)، اتأكد الإيميل من رسالة الدليل، واتعمل ملف الشركة بوصف حقيقي للمتجر ومنتجاته ولينك الموقع. الصفحة العامة ظاهرة: <a target=\"_blank\" href=\"https://qatretasal.com/\" rel=\"nofollow\">زيارة الموقع</a> — nofollow.",
+      "evidence": "https://sa.chrkat.com/company/qatretasal/",
+      "ts": "2026-12-24T10:20:53"
     }
   ]
 }
