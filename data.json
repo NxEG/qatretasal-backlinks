@@ -772,6 +772,21 @@
       "notes": "متخطى: رابط «أضف موقعك» بيحوّل لدليل مواقع إسلامية (nourallah.com) — مش تصنيف مناسب لمتجر عسل.",
       "evidence": "",
       "ts": "2026-12-24T15:19:36"
+    },
+    {
+      "id": "2026-12-24-curlie-org",
+      "date": "2026-12-24",
+      "platform": "Curlie (DMOZ سابقًا)",
+      "domain": "curlie.org",
+      "type": "directory",
+      "status": "skipped",
+      "profile_url": "https://curlie.org/World/Arabic/",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "متخطى: قسم اللغة العربية في Curlie أقسامه تجارة/عقارات/استثمار/سياحة/صناعات/كتب — مفيش قسم تسوق أو أغذية، وآخر تحديث للقسم ٢٠٢٣. مفيش تصنيف مناسب لمتجر عسل، والمراجعة التحريرية بتاخد شهور.",
+      "evidence": "",
+      "ts": "2026-12-24T15:20:50"
     }
   ]
 }
