@@ -712,6 +712,66 @@
       "notes": "فشل: دليل مواقع عربي مجاني بإضافة كزائر، الفورم متملي بالكامل (اسم، رابط، قسم تسوق وخدمات/متاجر إلكترونية، السعودية، العربية، وصف، كلمات، إيميل، وكابتشا حسابية 6+3=9 صح) والضغط على «إرسال للمراجعة» مش بيرجع أي استجابة ولا رسالة نجاح ولا خطأ.",
       "evidence": "",
       "ts": "2026-12-24T10:23:28"
+    },
+    {
+      "id": "2026-12-24-sedany-com",
+      "date": "2026-12-24",
+      "platform": "سيداني sedany.com",
+      "domain": "sedany.com",
+      "type": "directory",
+      "status": "pending",
+      "profile_url": "https://sedany.com/dir/add.php",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "دليل مواقع عربي مجاني: الفورم اتملي بالكامل (اسم الموقع، الرابط، وصف حقيقي للمتجر، كلمات مفتاحية، السعودية، عربي، قسم «أخرى ومنوعه»، والموافقة على الشروط) واتضغط «إضافة الموقع» والفورم رجع فاضي — يعني اتقدم. مستني مراجعة الدليل. لسه مش ظاهر في نتائج البحث.",
+      "evidence": "",
+      "ts": "2026-12-24T15:17:45"
+    },
+    {
+      "id": "2026-12-24-raddadi-com",
+      "date": "2026-12-24",
+      "platform": "دليل المواقع العربية raddadi.com",
+      "domain": "raddadi.com",
+      "type": "directory",
+      "status": "pending",
+      "profile_url": "https://www.raddadi.com/?action=dleel.showSection&secid=233",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "دليل مواقع عربي قديم (بدون حساب). الفورم اتملي بالكامل: الاسم، الإيميل، اسم الموقع، الرابط، القسم «مواقع اخرى»، وصف حقيقي، كلمات مفتاحية، وكابتشا صورة (0260) اتقرت من الاسكرين شوت. بعد «إضافة» الصفحة رجعت للرئيسية بدون رسالة تأكيد، والموقع لسه مش ظاهر في القسم 233 — يعني مستني مراجعة أو الكابتشا اترفضت. مستني تحقق.",
+      "evidence": "",
+      "ts": "2026-12-24T15:18:54"
+    },
+    {
+      "id": "2026-12-24-arab2-com",
+      "date": "2026-12-24",
+      "platform": "arab2 الدليل الطبي العربي",
+      "domain": "arab2.com",
+      "type": "directory",
+      "status": "skipped",
+      "profile_url": "https://www.arab2.com/arab-medical-directory/a/addition-hospital.html",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "متخطى: دليل طبي للمستشفيات والمراكز العلاجية — متجر عسل مش مناسب للتصنيف، وإدخاله هيبقى لينك خارج السياق.",
+      "evidence": "",
+      "ts": "2026-12-24T15:19:36"
+    },
+    {
+      "id": "2026-12-24-arabnet5-com",
+      "date": "2026-12-24",
+      "platform": "arabnet5 دليل المواقع",
+      "domain": "arabnet5.com",
+      "type": "directory",
+      "status": "skipped",
+      "profile_url": "https://www.arabnet5.com/web-directory/",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "متخطى: رابط «أضف موقعك» بيحوّل لدليل مواقع إسلامية (nourallah.com) — مش تصنيف مناسب لمتجر عسل.",
+      "evidence": "",
+      "ts": "2026-12-24T15:19:36"
     }
   ]
 }
