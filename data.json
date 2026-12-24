@@ -599,12 +599,12 @@
       "platform": "Weblium",
       "domain": "weblium.site",
       "type": "web2.0",
-      "status": "pending",
+      "status": "failed",
       "profile_url": "https://app.weblium.com/editor/website/6b2b80660bf5a386ae77d1d4",
       "anchor": "https://qatretasal.com/",
       "target": "https://qatretasal.com/",
       "link_type": "unknown",
-      "notes": "الحساب اتعمل (titotarek909050@gmail.com، الباسورد في الخزنة: Weblium — Qatret Asal) واتعمل موقع Blank website على الساب دومين المجاني ob015.weblium.site. المحرر فتح بس السؤال الترحيبي (Have you created websites before?) لسه على الشاشة، فمفيش محتوى ولا نشر. الجولة الجاية تكمّل: Add Block → Text بوصف المتجر + لينك qatretasal.com، وبعدين Publish.",
+      "notes": "الحساب اتعمل والموقع ob015.weblium.site اتنشر فعلًا (رسالة Your website is now available online)، والنص العربي اتكتب في المحرر واتأكد في الـDOM إن اللينك موجود، بس الصفحة الحية بعد نشرين لسه بتعرض نص القالب الافتراضي (Our Values / We always work hard...) بدون أي لينك — يعني الحفظ في المحرر مش بيوصل للنشر. كمان الموقع على تجربة ١٤ يوم بس (مش باقة مجانية دائمة). اتسجل فشل. الصفحة الحية محتاجة إما تتصلّح أو تتشال في جولة جاية لأنها دلوقتي فيها نص قالب.",
       "evidence": "",
       "ts": "2026-12-23T10:04:27"
     }
