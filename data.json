@@ -599,12 +599,12 @@
       "platform": "Weblium",
       "domain": "weblium.site",
       "type": "web2.0",
-      "status": "failed",
+      "status": "skipped",
       "profile_url": "https://app.weblium.com/editor/website/6b2b80660bf5a386ae77d1d4",
       "anchor": "https://qatretasal.com/",
       "target": "https://qatretasal.com/",
       "link_type": "unknown",
-      "notes": "الحساب اتعمل والموقع ob015.weblium.site اتنشر فعلًا (رسالة Your website is now available online)، والنص العربي اتكتب في المحرر واتأكد في الـDOM إن اللينك موجود، بس الصفحة الحية بعد نشرين لسه بتعرض نص القالب الافتراضي (Our Values / We always work hard...) بدون أي لينك — يعني الحفظ في المحرر مش بيوصل للنشر. كمان الموقع على تجربة ١٤ يوم بس (مش باقة مجانية دائمة). اتسجل فشل. الصفحة الحية محتاجة إما تتصلّح أو تتشال في جولة جاية لأنها دلوقتي فيها نص قالب.",
+      "notes": "٢٤ ديسمبر: الحساب اتعمل والموقع ob015.weblium.site اتنشر، بس المحرر مكانش بيحفظ النص العربي (الصفحة الحية فضلت بنص القالب Our Values بدون لينك). بناءً على قرار الأب: **الموقع اتشال من النشر** (Move to trash) والصفحة الحية بقت «this page doesn't exist» — اتأكدت. كمان الحساب كان على **تجربة ١٤ يوم مش باقة مجانية**، فالفئة دي بتتسجل «مش مجاني» وبتتشال من قائمة الفئة.",
       "evidence": "",
       "ts": "2026-12-23T10:04:27"
     }
