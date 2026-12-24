@@ -607,6 +607,51 @@
       "notes": "٢٤ ديسمبر: الحساب اتعمل والموقع ob015.weblium.site اتنشر، بس المحرر مكانش بيحفظ النص العربي (الصفحة الحية فضلت بنص القالب Our Values بدون لينك). بناءً على قرار الأب: **الموقع اتشال من النشر** (Move to trash) والصفحة الحية بقت «this page doesn't exist» — اتأكدت. كمان الحساب كان على **تجربة ١٤ يوم مش باقة مجانية**، فالفئة دي بتتسجل «مش مجاني» وبتتشال من قائمة الفئة.",
       "evidence": "",
       "ts": "2026-12-23T10:04:27"
+    },
+    {
+      "id": "2026-12-24-daleli-sa",
+      "date": "2026-12-24",
+      "platform": "دليلي daleli.sa",
+      "domain": "daleli.sa",
+      "type": "directory",
+      "status": "skipped",
+      "profile_url": "https://www.daleli.sa/advertisements/add-company",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "متخطى: فورم الإضافة بيطلب شرطين إلزاميين — شهادة السجل التجاري الأصلية PDF + رقم جوال سعودي صحيح. مفيش سجل تجاري معانا ومش هنخترع رقم. موقوف لحد ما أحمد يوفر السجل التجاري.",
+      "evidence": "",
+      "ts": "2026-12-24T10:08:12"
+    },
+    {
+      "id": "2026-12-24-musajil-com",
+      "date": "2026-12-24",
+      "platform": "مسجّل musajil.com",
+      "domain": "musajil.com",
+      "type": "directory",
+      "status": "failed",
+      "profile_url": "https://musajil.com/ar/أضف-نشاطك/",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "فشل: دليل سعودي مجاني بمراجعة يدوية، لكن الفورم (٥ خطوات) رفض يتقدم من الخطوة ١ للخطوة ٢ رغم إن كل الحقول الإلزامية متملية (اسم/تصنيف متاجر العسل/وصف) — مفيش رسالة خطأ ولا استجابة.",
+      "evidence": "",
+      "ts": "2026-12-24T10:08:12"
+    },
+    {
+      "id": "2026-12-24-ksadleel-com",
+      "date": "2026-12-24",
+      "platform": "دليل المملكة ksadleel.com",
+      "domain": "ksadleel.com",
+      "type": "directory",
+      "status": "failed",
+      "profile_url": "https://www.ksadleel.com/add-site.html",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "فشل: الفورم متملي بالكامل (اسم، رابط، وصف، قسم مواقع بيع وشراء، السعودية، إيميل) وكابتشا حسابية صح، والموقع رد: «تم رفض الطلب (اشتباه في إرسال آلي)». بيمنع الإرسال الآلي.",
+      "evidence": "",
+      "ts": "2026-12-24T10:08:12"
     }
   ]
 }
