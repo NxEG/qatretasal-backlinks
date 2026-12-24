@@ -697,6 +697,21 @@
       "notes": "دليل شركات سعودي مجاني: اتسجل حساب (qatretasal، الباسورد في الخزنة: Chrkat KSA — Qatret Asal)، اتأكد الإيميل من رسالة الدليل، واتعمل ملف الشركة بوصف حقيقي للمتجر ومنتجاته ولينك الموقع. الصفحة العامة ظاهرة: <a target=\"_blank\" href=\"https://qatretasal.com/\" rel=\"nofollow\">زيارة الموقع</a> — nofollow.",
       "evidence": "https://sa.chrkat.com/company/qatretasal/",
       "ts": "2026-12-24T10:20:53"
+    },
+    {
+      "id": "2026-12-24-mutawajid-com",
+      "date": "2026-12-24",
+      "platform": "متواجد mutawajid.com",
+      "domain": "mutawajid.com",
+      "type": "directory",
+      "status": "failed",
+      "profile_url": "https://mutawajid.com/add",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "unknown",
+      "notes": "فشل: دليل مواقع عربي مجاني بإضافة كزائر، الفورم متملي بالكامل (اسم، رابط، قسم تسوق وخدمات/متاجر إلكترونية، السعودية، العربية، وصف، كلمات، إيميل، وكابتشا حسابية 6+3=9 صح) والضغط على «إرسال للمراجعة» مش بيرجع أي استجابة ولا رسالة نجاح ولا خطأ.",
+      "evidence": "",
+      "ts": "2026-12-24T10:23:28"
     }
   ]
 }
