@@ -168,8 +168,8 @@
       "profile_url": "https://medium.com/p/8c00d70641e0",
       "anchor": "قطرة عسل",
       "target": "https://qatretasal.com/",
-      "link_type": "redirect",
-      "notes": "مقال أصلي بالعربي (أنواع العسل في السعودية، ~٥٥٨ كلمة) منشور على بروفايل المتجر، وفيه لينكين: واحد بنص «قطرة عسل» وواحد بالرابط في آخر المقال. مهم: ميديم بيمرّر اللينكين عبر medium.com/r/?url= فالقيمة السيو محدودة، لكن المقال حقيقي ومنشور للعامة على بروفايل باسم المتجر.",
+      "link_type": "nofollow",
+      "notes": "مقال على Medium عن أنواع العسل فى السعودية (السدر/الطلح/الزهور). ⚠️ تصحيح فحص ٢٨ ديسمبر: الصفحة حية (٢٠٠ فى المتصفح، robots=index,follow,max-image-preview:large) واللينك جوّاها ظاهر مباشرة <a href=\"https://qatretasal.com/\" rel=\"noopener ugc nofollow\"> — يعنى لينك حى بس nofollow، مش redirect wrapper زى ما اتسجل قبل كده. اتنقل من redirect لـnofollow.",
       "evidence": "",
       "ts": "2026-12-17T15:54:00"
     },
@@ -1057,6 +1057,21 @@
       "notes": "محاولة صفحة جديدة (عسل السدر مقابل عسل الطلح). محرر telegra.ph بيستخدم Quill: إدخال النص بـexecCommand ضاع (النص نزل من ٧١٧ لـ١٥٣ حرف)، وQuill.find مش بيرجع نسخة من المحرر عشان أضبط المحتوى بالـAPI، والكتابة بالكيبورد (form-input --mode keystrokes) وقفت عند ٣٠ ثانية وبعدها ١٧٢ حرف بس. مفيش نشر ومفيش لينك. ملاحظة من قبل: صفحة telegra.ph التانية اتمسحت بفلتر السبام بتاعهم بعد ٢٤ ساعة — فالمحتوى الباقى على telegra.ph (صفحة واحدة) لسه محتاج متابعة.",
       "evidence": "",
       "ts": "2026-12-27T09:53:56"
+    },
+    {
+      "id": "2026-12-28-tumblr-com",
+      "date": "2026-12-28",
+      "platform": "Tumblr (لينك بوست)",
+      "domain": "tumblr.com",
+      "type": "social",
+      "status": "published",
+      "profile_url": "https://qatretasalhoney.tumblr.com/post/837228683664277504",
+      "anchor": "https://qatretasal.com/",
+      "target": "https://qatretasal.com/",
+      "link_type": "dofollow",
+      "notes": "لينك بوست جديد (تاني منشور على نفس البلوق، الحد ٢ لكل نطاق). الحساب qatretasalhoney كان داخل عليه من الجلسة المحفوظة. الطريقة اللى نجحت: كتبت الرابط فى خانة «Type or paste link» بالكيبورد، وضغطت Enter (لأن زرار Post now كان disabled لحد ما الرابط يتأكد)، وبعدها الزرار بقى شغال والبوست اتنشر. التحقق من صفحة البوست نفسها: https://www.tumblr.com/qatretasalhoney/837228683664277504 — اللينك <a href=\"https://qatretasal.com/\" rel=\"noopener\"> → dofollow، ومفيش meta noindex. ملاحظة: عنوان البوست هو الرابط نفسه، فالنص الظاهر للّينك هو الـURL مش أنكور نصي.",
+      "evidence": "",
+      "ts": "2026-12-28T09:39:54"
     }
   ]
 }
