@@ -1089,6 +1089,51 @@
    "notes": "محاولة صفحة تانية بمحتوى ٣١١ كلمة عربي (عسل السدر: إقرا بطاقة المنتج صح) + لينك فى فقرة. النتيجة: مفيش نشر. التفاصيل: (١) config-c كان محجوز بوكيل GSC، وبعد ما اتفتح الدخول شغال هناك بس لوحة التحكم طلعت فاضية (مفيش كارت الموقع) والداشبورد بيرندر فاضيًا أحيانًا. (٢) القرار اتحول لـconfig-h، واتفتح lease هناك بس الداشبورد كمان رجع فاضيًا (٦٢ حرف بس، مفيش كارت موقع ولا رابط wizard) وصفحة البروفايل فاضية. (٣) تسجيل خروج/دخول بحساب تانى فى المتصفح المشترك ممنوع بقرار أحمد، فمش هحاول أبدّل الجلسة. المحتوى جاهز فى /tmp/site123-page.html ومحتاج جلسة شغالة عشان يتنشر.",
    "evidence": "",
    "ts": "2026-12-29T09:20:07"
+  },
+  {
+   "id": "2026-12-30-bookcardubai-com",
+   "date": "2026-12-30",
+   "platform": "BookCarDubai",
+   "domain": "bookcardubai.com",
+   "type": "guest_post",
+   "status": "skipped",
+   "profile_url": "",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "dofollow",
+   "notes": "قرار الأب: نتخطاه نهائيًا. الموقع بلوج تأجير عربيات فى دبى، وصفحة /write-for-us/ بتقبل جيست بوست مجانًا (٨٠٠–١٥٠٠ كلمة، ١–٢ باك لينك، إيميل infobookcardubai@gmail.com) واللينكات dofollow فعلًا (اتأكدت من مقال منشور: لينكات pursueit.ae عليها rel=\"noopener\" بس من غير nofollow). بس مقالات الضيوف عنده ملهاش علاقة بموضوعه خالص (شركة نقل أثاث، سيراميك عربيات، دروس طبخ) = نمط link farm. لينك dofollow من مكان زى ده مش أصل، ده مخاطرة. متخطى بقرار صريح.",
+   "evidence": "https://bookcardubai.com/write-for-us-uae-and-dubai-guest-posts/",
+   "ts": "2026-12-30T09:28:00"
+  },
+  {
+   "id": "2026-12-30-alblatta-com",
+   "date": "2026-12-30",
+   "platform": "Al'Blatta",
+   "domain": "alblatta.com",
+   "type": "guest_post",
+   "status": "skipped",
+   "profile_url": "",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "مجتمع وصفات لبنانى (جنوبنا). فورم التقديم (Tally) بياخد وصفات العيلة وقصص الجنوب بس، مجانى، ومفيش خانة لينك خالص. مقال عسل مش هيتقبل، ولو اتقبل فمن غير لينك. متخطى.",
+   "evidence": "https://alblatta.com/ar/contribute",
+   "ts": "2026-12-30T09:27:40"
+  },
+  {
+   "id": "2026-12-30-thaqafati-com",
+   "date": "2026-12-30",
+   "platform": "ثقافاتي",
+   "domain": "thaqafati.com",
+   "type": "guest_post",
+   "status": "skipped",
+   "profile_url": "",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "paid",
+   "notes": "بيقبل مقالات مجانية فى تصنيف «وصفات شهية» و«صحة وتغذية»، بس بيبيع الباك لينك كخدمة مدفوعة بالنص: «يمكنكم نشر رابط خاص بموقعكم (باك لينك) داخل المقالة من خلال خدماتنا المدفوعة». يعنى المقال المجانى من غير لينك، واللينك بفلوس = نشر مدفوع وممنوع. متخطى.",
+   "evidence": "https://thaqafati.com/أكتب-معنا/",
+   "ts": "2026-12-30T09:22:50"
   }
  ],
  "daylog": [
