@@ -1136,6 +1136,21 @@
    "notes": "بيقبل مقالات مجانية فى تصنيف «وصفات شهية» و«صحة وتغذية»، بس بيبيع الباك لينك كخدمة مدفوعة بالنص: «يمكنكم نشر رابط خاص بموقعكم (باك لينك) داخل المقالة من خلال خدماتنا المدفوعة». يعنى المقال المجانى من غير لينك، واللينك بفلوس = نشر مدفوع وممنوع. متخطى.",
    "evidence": "https://thaqafati.com/أكتب-معنا/",
    "ts": "2026-12-30T09:22:50"
+  },
+  {
+   "id": "2026-12-31-substack-com",
+   "date": "2026-12-31",
+   "platform": "Substack",
+   "domain": "substack.com",
+   "type": "blog",
+   "status": "pending",
+   "profile_url": "https://qatretasal.substack.com/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "dofollow",
+   "notes": "الإيميل titotarek909050@gmail.com كان مسجّل على Substack من قبل («This email is already registered») فمفيش حساب جديد اتعمل — دخلت بكود ٦ أرقام من الجيميل. المنشور qatretasal.substack.com («قطرة عسل | Qatret Asal»، مجانى) اتعمل، والمقال مكتوب بالعربى (~٥٠٠ كلمة عن التبلور) وفيه زرار CTA على https://qatretasal.com/ — اللينك فى المحرر بـrel=none. **بس النشر مش بيكتمل:** ٣ محاولات على «Send to everyone now» — الزرار بيلفّ «Saving…» والديالوج يقفل، والبوست يفضل فى Drafts و`/archive` بتقول «No posts»، **من غير أى رسالة خطأ**. ملحوظة: المحاولة الأولى ضيّعت نص المقال من المحرر بعد reload (form-input على contenteditable مش بيتزامن) — اتعاد كتابته بالكيبورد واتأكد إنه محفوظ. الحالة pending مش منشور: مفيش لينك ظاهر على صفحة عامة. الخطة: محاولة Schedule واحدة، وفحص خطوات الإطلاق فى الإعدادات، وبعدها skipped والانتقال لـJimdo.",
+   "evidence": "https://qatretasal.substack.com/",
+   "ts": "2026-12-31T09:55:00"
   }
  ],
  "daylog": [
