@@ -1143,14 +1143,29 @@
    "platform": "Substack",
    "domain": "substack.com",
    "type": "blog",
-   "status": "pending",
+   "status": "skipped",
    "profile_url": "https://qatretasal.substack.com/",
    "anchor": "",
    "target": "https://qatretasal.com/",
-   "link_type": "dofollow",
-   "notes": "الإيميل titotarek909050@gmail.com كان مسجّل على Substack من قبل («This email is already registered») فمفيش حساب جديد اتعمل — دخلت بكود ٦ أرقام من الجيميل. المنشور qatretasal.substack.com («قطرة عسل | Qatret Asal»، مجانى) اتعمل، والمقال مكتوب بالعربى (~٥٠٠ كلمة عن التبلور) وفيه زرار CTA على https://qatretasal.com/ — اللينك فى المحرر بـrel=none. **بس النشر مش بيكتمل:** ٣ محاولات على «Send to everyone now» — الزرار بيلفّ «Saving…» والديالوج يقفل، والبوست يفضل فى Drafts و`/archive` بتقول «No posts»، **من غير أى رسالة خطأ**. ملحوظة: المحاولة الأولى ضيّعت نص المقال من المحرر بعد reload (form-input على contenteditable مش بيتزامن) — اتعاد كتابته بالكيبورد واتأكد إنه محفوظ. الحالة pending مش منشور: مفيش لينك ظاهر على صفحة عامة. الخطة: محاولة Schedule واحدة، وفحص خطوات الإطلاق فى الإعدادات، وبعدها skipped والانتقال لـJimdo.",
+   "link_type": "unknown",
+   "notes": "الإيميل titotarek909050@gmail.com كان مسجّل على Substack من قبل («This email is already registered») فمفيش حساب جديد اتعمل — دخلت بكود ٦ أرقام من الجيميل. المنشور qatretasal.substack.com («قطرة عسل | Qatret Asal»، مجانى) اتعمل، والمقال مكتوب بالعربى (~٥٠٠ كلمة عن التبلور) وفيه زرار CTA على https://qatretasal.com/ — اللينك فى المحرر بـrel=none. **بس النشر مش بيكتمل:** ٣ محاولات على «Send to everyone now» — الزرار بيلفّ «Saving…» والديالوج يقفل، والبوست يفضل فى Drafts و`/archive` بتقول «No posts»، **من غير أى رسالة خطأ**. ملحوظة: المحاولة الأولى ضيّعت نص المقال من المحرر بعد reload (form-input على contenteditable مش بيتزامن) — اتعاد كتابته بالكيبورد واتأكد إنه محفوظ. الحالة pending مش منشور: مفيش لينك ظاهر على صفحة عامة. الخطة: محاولة Schedule واحدة، وفحص خطوات الإطلاق فى الإعدادات، وبعدها skipped والانتقال لـJimdo. | ١ يناير: محاولة إعادة النشر اتعطّلت — الـsaving browser بتاع نفس الـconfig محجوز بمهمة تانية (upload s29-s34 for Jan 2-4 slots)، والـbrowser اللى مبيحفظش بيفتح المحرر على spinner من غير ما يحمّل المسودة (contenteditable مش موجود)، وصفحة settings بتعمل timeout. مش دليل إن المنصة اتصلحت ولا اتكسرت — المحاولة ماوصلتش. | ١ يناير ١:٣٠م — محاولة أخيرة على الـsaving browser (config-c اتفك): المحرر فتح والمسودة كاملة (٢٦٦٩ حرف)، وديالوج النشر فتح، وفعّلت «Schedule time to email and publish» والزرار بقى «Send to everyone in a day» وضغطته — **ونفس النتيجة: البوست فضل فى Drafts (Drafts 1) والـScheduled فاضى**. يعنى النشر الفورى والمجدول الاتنين بيفشلوا بصمت. صفحة الإعدادات فتحت عادى ومفيش تحذير تحقق إيميل ظاهر. **اتسجل skipped بقرار الأب: منصة بترفض النشر بلا رسالة — مش هنصرف عليها يوم تانى.**",
    "evidence": "https://qatretasal.substack.com/",
    "ts": "2026-12-31T09:55:00"
+  },
+  {
+   "id": "2027-01-01-destinationksa-com",
+   "date": "2027-01-01",
+   "platform": "ديستينيشن السعودية",
+   "domain": "destinationksa.com",
+   "type": "guestpost",
+   "status": "pending",
+   "profile_url": "https://destinationksa.com/ar/contributor-form/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "تقديم فكرة (مش مقال) على فورم «ساهم مع ديستينيشن». القيم: الاسم «فريق قطرة عسل» · الإيميل titotarek909050@gmail.com (المربوط، بإذن «our email» عند أحمد) · الجوال +966554494088 (المنشور فى JSON-LD المتجر) · «وش تقدم» = كتابة · رابط الأعمال https://qatretasal.com/ · فكرة من ٥ سطور عن اختيار العسل وقراءة الملصق، مجانية وغير إعلانية. **اتضغط إرسال ١:٣٧:٤٢م EET والفورم اختفى من الصفحة (منطقة الفورم بقت فاضية) — مفيش رسالة تأكيد ولا رقم مرجعى ولا أى alert.** فالحالة pending: محتاج تأكيد (رد إيميل أو إعادة تقديم لو مفيش رد).",
+   "evidence": "https://destinationksa.com/ar/contributor-form/",
+   "ts": "2027-01-01T13:37:42"
   }
  ],
  "daylog": [
@@ -1174,6 +1189,13 @@
    "attempts": 0,
    "reason": "صفر نشر النهاردة — المسار التحريرى لسه واقف على كلمة أحمد. اللى اتعمل: (١) فحص صحة ١٧ صفحة منشورة: ١٣ بـHTTP و٤ بالمتصفح. site123 حى وdofollow (rel=noopener noreferrer) · medium حى واللينك nofollow وrobots index,follow (الـ403 بتاع curl حجب بوتس مش مشكلة) · **tumblr ×٢ ميتين**: البلوج qatretasalhoney.tumblr.com بيرجع صفحة tumblr «There's nothing here» على الجذر والبوست والـ/rss والـ/api/read/json، على إعدادين مختلفين — والـRSS لبلوج عام بيشتغل من غير دخول، فالبلوج نفسه اتشال. (٢) البلوجين اتنقلوا من published لـblocked بقرار الأب، والـdofollow الحى بقى ٦ + لينك direct واحد. (٣) فحص بدائل tumblr بالمتصفح: Substack وJimdo dofollow متأكدين · Webnode nofollow+noindex · Tilda عندها meta robots=nofollow على مستوى الصفحة · Wix مفيش دليل. (٤) تحليل الـ٢٤ فشل: كابتشا ٣ · محرر بيرفض الأتمتة ٤ · دليل عربى بيرفض الإرسال الآلى ٤ · تسجيل مقفول ٤ · حساب قديم/دخول مكسور ٢ · المنصة شالت المحتوى ١ · رفض المحتوى ١ · محتاج تدخل أحمد ١ · مشكلة حساب جوجل ١ · موقع بايظ ١ · noindex ١ · داشبورد فاضية ١. **مفيش فشل واحد سببه «محتاج session من متصفح أحمد»** — الجلسات بتاعتنا.",
    "next": "١ يناير: تسجيل Substack وJimdo (بإيميل بس، من غير تدخل أحمد) ونشر أول صفحة على كل واحد · استغلال الفتحات الفاضية على المنصات الشغالة (strikingly ١ · site123 ١ · carrd ١) · فحص سياسة لينكات ليالينا · الـ٤ حاجات المعلقة عند أحمد."
+  },
+  {
+   "date": "2027-01-01",
+   "published": 0,
+   "attempts": 1,
+   "reason": "صفر نشر. (١) فحص صحة ١٥ صفحة منشورة: **صفر لينك ميت** — ١٣ اتأكدوا بـHTTP بنفس الـrel، واتنين curl بيحجبهم (medium 403 · site123 202) وكلاهما اتأكد حى بالمتصفح ٣١ ديسمبر. (٢) Substack: محاولة إعادة نشر واحدة فشلت لأسباب تقنية عندنا — الـsaving browser محجوز بمهمة وكيل تانى، والـbrowser اللى مبيحفظش بيفتح المحرر على spinner (المسودة مش بتحمّل) وصفحة الإعدادات timeout. مفيش محاولة نشر اتعملت النهاردة. (٣) ليالينا: curl محجوب (٥KB صفحة حجب) — محتاج متصفح. (٤) بعد ما الـsaving browser اتفك ١:٢٩م: محاولة نشر Substack مجدولة — فشلت برضه بصمت (فضلت Draft). اتسجل skipped بقرار الأب. (٥) ١:٣٧م: تقديم فكرة على ديستينيشن السعودية (فورم) — الفورم اختفى بعد الإرسال من غير رسالة تأكيد؛ مسجل pending لحد ما يبان رد.",
+   "next": "٢ يناير: Strikingly (فتحة واحدة متبقية على النطاق) أو Jimdo — الصفحة والنص جاهزين فى jimdo-plan.md · ليالينا · build+الملفين أول الجولة."
   }
  ]
 }
