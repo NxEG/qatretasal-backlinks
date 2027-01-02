@@ -1211,6 +1211,36 @@
    "notes": "إرسال عرض جيست بوست ١٢:١٤:١٩م EET من titotarek909050@gmail.com إلى anna@lafianna.com، الموضوع «Guest post (1,056 words): why honey crystallises, and what to do about it»، ومعه lafianna-article.docx («Why Your Honey Crystallised, and What to Do About It»، ١٠٥٦ كلمة، لينكين، بدون ادعاءات صحية). شرطهم: ١٠٠٠+ كلمة. Gmail id: 1a2d5e49f15f34bc.",
    "evidence": "",
    "ts": "2027-01-02T12:14:19"
+  },
+  {
+   "id": "2027-01-02-strikingly-com",
+   "date": "2027-01-02",
+   "platform": "Strikingly (صفحة تانية)",
+   "domain": "mystrikingly.com",
+   "type": "blog",
+   "status": "skipped",
+   "profile_url": "https://qatretasal.mystrikingly.com/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "الخطة المجانية بتسمح بـ٥ صفحات (المودال أكد كده). اتعملت صفحة جديدة بعنوان «أنواع العسل: إزاى تختار بين السدر والطلح والزهور» واتسجلت على qatretasal.mystrikingly.com/1، **بس زرار «Add New Section» مش موجود فى الـDOM على صفحة فاضية** (الرسالة بتقول اضغطه من الـtoolbar والـtoolbar مش بيظهر) — فمقدرتش أحط محتوى. الصفحة اتخفت من الـnavigation (unchecked) و**ماتنشرتش** (زرار Publish لسه عليه علامة تغييرات غير منشورة). يعنى الموقع الحى زى ما هو ومفيش صفحة فاضية ظاهرة.",
+   "evidence": "",
+   "ts": "2027-01-02T12:17:00"
+  },
+  {
+   "id": "2027-01-02-jimdo-com",
+   "date": "2027-01-02",
+   "platform": "Jimdo",
+   "domain": "jimdosite.com",
+   "type": "blog",
+   "status": "skipped",
+   "profile_url": "https://my-website-177840060-2957.jimdosite.com/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "الحساب موجود من ١١ ديسمبر (الباسورد فى الخزنة شغال) والموقع موجود باسم «قطرة عسل» على my-website-177840060-2957.jimdosite.com، **بس ماتنشرش ولا مرة** (آخر حفظ ٢١ ديسمبر). المحتوى الحالى **قالب مولّد بالـAI بالإنجليزى** («Natural Saudi Honey, Clearly Sourced» وصفحات About Me / Contact / Gallery) — **نص مش من كتابتنا وفيه ادعاءات مش متحقق منها** (زى «Clearly Sourced»). **قرار: مش هنشر موقع بنص AI مش متحقق منه باسم المتجر** — نشر ده أخطر من عدم وجود لينك. المحرر canvas/AI وبيحتاج استبدال النص كله قبل أى نشر. **مؤجل لحد ما يتكتب محتوى حقيقى على الصفحة.**",
+   "evidence": "",
+   "ts": "2027-01-02T12:15:00"
   }
  ],
  "daylog": [
@@ -1246,7 +1276,7 @@
    "date": "2027-01-02",
    "published": 0,
    "attempts": 3,
-   "reason": "٣ تقديمات جيست بوست اتبعتوا (mezze ٩:٢٠:٤٢ · urbankhaleej ١٠:٣٦:٥٦ · lafianna ١٢:١٤:١٩) — كلهم pending لحد رد المحرر · وتقديم ديستينيشن مؤكد الاستلام بإيميل تلقائى (١ يناير).",
+   "reason": "٣ تقديمات جيست بوست اتبعتوا (mezze ٩:٢٠:٤٢ · urbankhaleej ١٠:٣٦:٥٦ · lafianna ١٢:١٤:١٩) — كلهم pending لحد رد المحرر · وتقديم ديستينيشن مؤكد الاستلام بإيميل تلقائى (١ يناير). · Jimdo وStrikingly: ماتنشرش (Jimdo قالب AI مش متحقق منه · Strikingly زرار إضافة section مش ظاهر على صفحة فاضية) — الاتنين اتسجلوا skipped بسبابهم.",
    "next": "urbankhaleej ١٠:٣٠ · lafianna ١٢:٠٠ · Jimdo/Strikingly · فحص ديستينيشن."
   }
  ]
