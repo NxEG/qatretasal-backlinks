@@ -1163,9 +1163,54 @@
    "anchor": "",
    "target": "https://qatretasal.com/",
    "link_type": "unknown",
-   "notes": "تقديم فكرة (مش مقال) على فورم «ساهم مع ديستينيشن». القيم: الاسم «فريق قطرة عسل» · الإيميل titotarek909050@gmail.com (المربوط، بإذن «our email» عند أحمد) · الجوال +966554494088 (المنشور فى JSON-LD المتجر) · «وش تقدم» = كتابة · رابط الأعمال https://qatretasal.com/ · فكرة من ٥ سطور عن اختيار العسل وقراءة الملصق، مجانية وغير إعلانية. **اتضغط إرسال ١:٣٧:٤٢م EET والفورم اختفى من الصفحة (منطقة الفورم بقت فاضية) — مفيش رسالة تأكيد ولا رقم مرجعى ولا أى alert.** فالحالة pending: محتاج تأكيد (رد إيميل أو إعادة تقديم لو مفيش رد).",
+   "notes": "تقديم فكرة (مش مقال) على فورم «ساهم مع ديستينيشن». القيم: الاسم «فريق قطرة عسل» · الإيميل titotarek909050@gmail.com (المربوط، بإذن «our email» عند أحمد) · الجوال +966554494088 (المنشور فى JSON-LD المتجر) · «وش تقدم» = كتابة · رابط الأعمال https://qatretasal.com/ · فكرة من ٥ سطور عن اختيار العسل وقراءة الملصق، مجانية وغير إعلانية. **اتضغط إرسال ١:٣٧:٤٢م EET والفورم اختفى من الصفحة (منطقة الفورم بقت فاضية) — مفيش رسالة تأكيد ولا رقم مرجعى ولا أى alert.** فالحالة pending: محتاج تأكيد (رد إيميل أو إعادة تقديم لو مفيش رد). | ✅ **اتأكد الاستلام:** إيميل تأكيد تلقائى من no-reply@send.destinationksa.com بعنوان «وصلتنا فكرتك» الساعة ١:٣٧:٤٣م EET (١ يناير) — Gmail id 1a2d10a9fd9a2baa — وفيه نص الفكرة اللى بعتناها بالحرف. الإيميل بيقول إنهم بيردوا سواء بالموافقة أو الرفض، وأن الاتفاق على التفاصيل بيحصل قبل النشر. **فيه تأكيد تلقائى — تصحيح لكلامى قبل كده.**",
    "evidence": "https://destinationksa.com/ar/contributor-form/",
    "ts": "2027-01-01T13:37:42"
+  },
+  {
+   "id": "2027-01-02-mezze-my",
+   "date": "2027-01-02",
+   "platform": "MEZZE.MY",
+   "domain": "mezze.my",
+   "type": "guestpost",
+   "status": "pending",
+   "profile_url": "https://mezze.my/write-for-us/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "إرسال عرض جيست بوست (إيميل) ٩:٢٠:٤٢ص EET من titotarek909050@gmail.com إلى contact@mezze.my، الموضوع «Guest Contribution Submission» (إجبارى عندهم بالنص)، ومعاه mezze-article.docx («Honey at the Table: A Cook's Guide to the Jars on a Levantine Shelf»، ٨٨٥ كلمة) + بيو ٧٥ كلمة. النص معتمد من الأب بالحرف بعد تصحيح «We are based in Saudi Arabia» لـ«We ship across Saudi Arabia» (مسنودة من صفحة سياسة الشحن). Gmail message id: 1a2d545a9b36d21c. بيردوا خلال أسبوعين حسب صفحتهم.",
+   "evidence": "",
+   "ts": "2027-01-02T09:20:42"
+  },
+  {
+   "id": "2027-01-02-urbankhaleej-com",
+   "date": "2027-01-02",
+   "platform": "Urban Khaleej",
+   "domain": "urbankhaleej.com",
+   "type": "guestpost",
+   "status": "pending",
+   "profile_url": "https://urbankhaleej.com/write-for-us/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "إرسال عرض جيست بوست ١٠:٣٦:٥٦ص EET من titotarek909050@gmail.com إلى urbankhalej@gmail.com، الموضوع «Guest post for your food & dining section: reading a honey label»، ومعه urbankhaleej-article.docx («Honey on a Gulf Shelf: Reading the Label Before You Buy»، ٥٤٢ كلمة، لينكين) + Author details (الاسم: The Qatret Asal team + بيو). شروطهم: ٥٠٠+ كلمة، ٢ لينك كحد أقصى، حصرى، ورد فى ٥–٧ أيام عمل. Gmail id: 1a2d58b740c052dc. ملاحظة: صفحتهم بتذكر «Search Engine Value» — يعنى متوقع nofollow، ولازم فحص rel بعد النشر.",
+   "evidence": "",
+   "ts": "2027-01-02T10:36:56"
+  },
+  {
+   "id": "2027-01-02-lafianna-com",
+   "date": "2027-01-02",
+   "platform": "Lafianna",
+   "domain": "lafianna.com",
+   "type": "guestpost",
+   "status": "pending",
+   "profile_url": "https://lafianna.com/",
+   "anchor": "",
+   "target": "https://qatretasal.com/",
+   "link_type": "unknown",
+   "notes": "إرسال عرض جيست بوست ١٢:١٤:١٩م EET من titotarek909050@gmail.com إلى anna@lafianna.com، الموضوع «Guest post (1,056 words): why honey crystallises, and what to do about it»، ومعه lafianna-article.docx («Why Your Honey Crystallised, and What to Do About It»، ١٠٥٦ كلمة، لينكين، بدون ادعاءات صحية). شرطهم: ١٠٠٠+ كلمة. Gmail id: 1a2d5e49f15f34bc.",
+   "evidence": "",
+   "ts": "2027-01-02T12:14:19"
   }
  ],
  "daylog": [
@@ -1196,6 +1241,13 @@
    "attempts": 1,
    "reason": "صفر نشر. (١) فحص صحة ١٥ صفحة منشورة: **صفر لينك ميت** — ١٣ اتأكدوا بـHTTP بنفس الـrel، واتنين curl بيحجبهم (medium 403 · site123 202) وكلاهما اتأكد حى بالمتصفح ٣١ ديسمبر. (٢) Substack: محاولة إعادة نشر واحدة فشلت لأسباب تقنية عندنا — الـsaving browser محجوز بمهمة وكيل تانى، والـbrowser اللى مبيحفظش بيفتح المحرر على spinner (المسودة مش بتحمّل) وصفحة الإعدادات timeout. مفيش محاولة نشر اتعملت النهاردة. (٣) ليالينا: curl محجوب (٥KB صفحة حجب) — محتاج متصفح. (٤) بعد ما الـsaving browser اتفك ١:٢٩م: محاولة نشر Substack مجدولة — فشلت برضه بصمت (فضلت Draft). اتسجل skipped بقرار الأب. (٥) ١:٣٧م: تقديم فكرة على ديستينيشن السعودية (فورم) — الفورم اختفى بعد الإرسال من غير رسالة تأكيد؛ مسجل pending لحد ما يبان رد.",
    "next": "٢ يناير: Strikingly (فتحة واحدة متبقية على النطاق) أو Jimdo — الصفحة والنص جاهزين فى jimdo-plan.md · ليالينا · build+الملفين أول الجولة."
+  },
+  {
+   "date": "2027-01-02",
+   "published": 0,
+   "attempts": 3,
+   "reason": "٣ تقديمات جيست بوست اتبعتوا (mezze ٩:٢٠:٤٢ · urbankhaleej ١٠:٣٦:٥٦ · lafianna ١٢:١٤:١٩) — كلهم pending لحد رد المحرر · وتقديم ديستينيشن مؤكد الاستلام بإيميل تلقائى (١ يناير).",
+   "next": "urbankhaleej ١٠:٣٠ · lafianna ١٢:٠٠ · Jimdo/Strikingly · فحص ديستينيشن."
   }
  ]
 }
